@@ -274,6 +274,9 @@ def capture(args):
             variation_checks=None
             if args.scenario == "variation_selection":
                 variation_checks=check_links(cdp,args,manifest)
+                if variation_checks[1].get('method')=='selection_help_links':
+                    # A real link may have navigated to a fresh document.
+                    prepare_images(cdp,height)
             cdp.call("Runtime.evaluate", {"expression": "document.fonts.ready", "awaitPromise": True, "returnByValue": True})
             checks = cdp.call("Runtime.evaluate", {"expression": INSPECT, "returnByValue": True})["result"]["value"]
             # Variant selection may change the primary image: wait before measuring.
