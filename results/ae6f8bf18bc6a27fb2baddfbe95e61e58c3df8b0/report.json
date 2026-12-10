@@ -1,0 +1,173 @@
+{
+  "worker_version": "1.1.0",
+  "job_id": "ae6f8bf18bc6a27fb2baddfbe95e61e58c3df8b0",
+  "url": "https://www.jesusschmuck.com/",
+  "scenario": "initial",
+  "captures": [
+    {
+      "viewport": "mobile",
+      "width": 375,
+      "height": 10000,
+      "sha256": "ef976436bdca4e763726e02f480d721b9d73565dbce77fa2cd089254dffae55a",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          }
+        ],
+        "variation_selects": 0,
+        "variation_selected": false,
+        "button_states": [],
+        "document_title": "Christlicher Schmuck Online-Shop ✝️ | Jesus Schmuck",
+        "final_url": "https://www.jesusschmuck.com/",
+        "full_height": 20236,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "mobile.png"
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 10000,
+      "sha256": "a854f841ff43ad7398b2baaab59107f8cdc8847b1f3f43ee39d5142a251dee6b",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          }
+        ],
+        "variation_selects": 0,
+        "variation_selected": false,
+        "button_states": [],
+        "document_title": "Christlicher Schmuck Online-Shop ✝️ | Jesus Schmuck",
+        "final_url": "https://www.jesusschmuck.com/",
+        "full_height": 11095,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "desktop.png"
+    }
+  ],
+  "source_fingerprint": "ee3d09bd41f3d43e7eb390836ff9ad0fc8d88a66f1c484c7f9e61986fed93d76",
+  "runner": {
+    "provider": "github_actions",
+    "run_id": "48572753070",
+    "source_commit": "31425df800c6d83c2955a97ff595d490beab0395",
+    "sandbox_disabled": false,
+    "authenticated": false,
+    "worker_sha256": "0f543bc7e836ae794c85cd0e46d0e78a309dee73072010d0195a36caa99ce7b6"
+  }
+}
