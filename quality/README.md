@@ -16,3 +16,6 @@ as an external worker report. A captured page is not automatically a passed test
 
 No orders, account pages, drafts, publishing, credentials or customer data belong here.
 Full-height screenshots are bounded at 10,000px; omitted areas remain unverified.
+
+The capture subprocess receives only PATH, HOME, locale and temporary-directory
+settings. The short-lived GitHub write token exists only in the publishing step.
