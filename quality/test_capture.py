@@ -71,6 +71,8 @@ try:
     ok(worker.evaluate_variant(link,state,manifest)['overall']=='not_verified','missing variant evidence unknown')
     state.update(variation_id=101,price_text='999,00 EUR',image_url=origin+'gold.svg',button_present=True,button_disabled=False)
     ok(worker.evaluate_variant(link,state,manifest)['price']=='fail','wrong price detected')
+    ok(worker.evaluate_variant(link,dict(state,price_text='29,99 EUR',button_disabled=True),manifest)['stock']=='fail','contradictory purchase state fails')
+    ok(worker.evaluate_variant(link,dict(state,button_present=False),manifest)['stock']=='not_verified','absent button remains unknown')
     print(f'PASS {checks} sandboxed browser, lazy-image, broken-image, control, link, privacy and negative checks')
 finally:
     server.shutdown();server.server_close()

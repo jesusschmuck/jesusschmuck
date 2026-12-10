@@ -178,7 +178,7 @@ def evaluate_variant(link,state,manifest):
     try:price='pass' if abs(float(amount)-float(variant['price']))<0.011 else 'fail'
     except ValueError:price='not_verified'
     image='pass' if variant['image_url'] and image_identity(state.get('image_url',''))==image_identity(variant['image_url']) else ('fail' if variant['image_url'] else 'not_verified')
-    stock='pass' if state.get('button_present') and (not state.get('button_disabled'))==bool(variant['in_stock']) else 'not_verified'
+    stock=('pass' if (not state.get('button_disabled'))==bool(variant['in_stock']) else 'fail') if state.get('button_present') else 'not_verified'
     fields={'attributes':'pass' if attrs else 'fail','variation_id':'pass' if id_ok else 'fail','price':price,'image':image,'stock':stock}
     return fields|{'overall':'fail' if 'fail' in fields.values() else ('not_verified' if 'not_verified' in fields.values() else 'pass')}
 
