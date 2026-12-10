@@ -3,7 +3,7 @@
 import argparse, base64, hashlib, ipaddress, json, os, re, select, shutil, socket, struct
 import subprocess, tempfile, time, urllib.parse, urllib.request
 
-VERSION = "1.2.0"
+VERSION = "1.2.1"
 DENIED = ("wp-admin", "wp-login", "wp-json", "checkout", "warenkorb", "/cart", "/kasse", "my-account", "mein-konto", "order-pay", "order-received")
 
 def origin(url):
@@ -235,6 +235,16 @@ def prepare_images(cdp,height):
     cdp.call('Runtime.evaluate',{'expression':'window.scrollTo(0,0)'})
     cdp.pump(1)
 
+def bounded_screenshot(cdp,width,viewport_height,full_height,max_bytes=5*1024*1024):
+    height=max(viewport_height,min(10000,full_height))
+    limited=False
+    while True:
+        data=cdp.call('Page.captureScreenshot',{'format':'png','captureBeyondViewport':True,'clip':{'x':0,'y':0,'width':width,'height':height,'scale':1}},timeout=25)['data']
+        raw=base64.b64decode(data,validate=True)
+        if len(raw)<=max_bytes:return data,raw,height,limited
+        if height<=viewport_height:raise ValueError('Even one viewport exceeds transfer limit; no verified capture')
+        height=max(viewport_height,int(height*.7));limited=True
+
 def capture(args):
     validate_url(args.url, args.origin)
     os.makedirs(args.output, exist_ok=True)
@@ -281,16 +291,14 @@ def capture(args):
             checks = cdp.call("Runtime.evaluate", {"expression": INSPECT, "returnByValue": True})["result"]["value"]
             # Variant selection may change the primary image: wait before measuring.
             cdp.pump(.5)
-            checks['image_checks']=cdp.call('Runtime.evaluate',{'expression':IMAGE_CHECKS,'returnByValue':True})['result']['value']
             if variation_checks:
                 checks['variation_checks'],checks['variation_check_summary']=variation_checks
             if origin(checks["final_url"]) != origin(args.url):
                 raise RuntimeError("Navigation left the approved public origin")
-            capture_height = max(height, min(10000, checks["full_height"]))
-            screenshot = cdp.call("Page.captureScreenshot", {"format": "png", "captureBeyondViewport": True, "clip": {"x": 0, "y": 0, "width": width, "height": capture_height, "scale": 1}}, timeout=25)["data"]
-            raw = base64.b64decode(screenshot, validate=True)
-            if len(raw) > 5*1024*1024:
-                raise ValueError("Screenshot exceeds transfer limit")
+            screenshot,raw,capture_height,size_limited=bounded_screenshot(cdp,width,height,checks['full_height'])
+            checks['image_checks']=cdp.call('Runtime.evaluate',{'expression':IMAGE_CHECKS.replace('<10000','<'+str(capture_height)),'returnByValue':True})['result']['value']
+            checks['image_checks']['scope_height']=capture_height
+            checks['capture_size_limited']=size_limited
             with open(os.path.join(args.output, label+".png"), "wb") as f:
                 f.write(raw)
             checks["blocked_requests"] = cdp.blocked[:30]

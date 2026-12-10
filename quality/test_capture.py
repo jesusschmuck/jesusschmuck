@@ -73,6 +73,19 @@ try:
     ok(worker.evaluate_variant(link,state,manifest)['price']=='fail','wrong price detected')
     ok(worker.evaluate_variant(link,dict(state,price_text='29,99 EUR',button_disabled=True),manifest)['stock']=='fail','contradictory purchase state fails')
     ok(worker.evaluate_variant(link,dict(state,button_present=False),manifest)['stock']=='not_verified','absent button remains unknown')
+    class LargeCapture:
+        def __init__(self):self.heights=[]
+        def call(self,method,params,**kw):
+            h=params['clip']['height'];self.heights.append(h)
+            return {'data':base64.b64encode(b'x'*(200 if h>3000 else 20)).decode()}
+    fake=LargeCapture();data,raw,h,limited=worker.bounded_screenshot(fake,1440,1000,10000,max_bytes=100)
+    ok(limited and len(raw)<=100 and 1000<=h<10000,'oversize capture reduced within limit')
+    ok(fake.heights==sorted(fake.heights,reverse=True),'capture height only decreases')
+    class AlwaysLarge:
+        def call(self,*a,**kw):return {'data':base64.b64encode(b'x'*200).decode()}
+    try:worker.bounded_screenshot(AlwaysLarge(),375,812,812,max_bytes=100)
+    except ValueError:ok(True,'even one oversize viewport is not falsely accepted')
+    else:raise AssertionError('oversize viewport accepted')
     print(f'PASS {checks} sandboxed browser, lazy-image, broken-image, control, link, privacy and negative checks')
 finally:
     server.shutdown();server.server_close()
