@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "75942338fc0be21177fbbe057d3a0e2e740d30d2",
+  "url": "https://www.jesusschmuck.com/thaddaeus-hufeisen-charm-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "13aec801e6d010a693407f6064adeecdae4ad0416d13285075216dfc418e1c80",
+  "run_id": "48586456145",
+  "source_commit": "175e837f66c7b4f02d7d7d156d2f5096942f448e",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1796918299,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
