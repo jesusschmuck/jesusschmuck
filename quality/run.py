@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Anonymous public-shop checks; no credentials, purchases or off-origin fetches."""
-import hashlib, json, os, pathlib, re, shutil, subprocess, sys, tempfile, urllib.request
+import hashlib, json, os, pathlib, re, shutil, subprocess, sys, tempfile, time, urllib.request, urllib.error
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ORIGIN = 'https://www.jesusschmuck.com/'
@@ -8,8 +8,16 @@ QUEUE = ORIGIN + 'wp-json/jsagent-public/v1/visual-queue'
 
 def get_queue():
     req = urllib.request.Request(QUEUE, headers={'User-Agent':'Jesusschmuck-Public-Quality/1.0'})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        data = r.read(1024*1024+1)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = r.read(1024*1024+1)
+            break
+        except (urllib.error.URLError,TimeoutError,OSError) as exc:
+            retryable=not isinstance(exc,urllib.error.HTTPError) or exc.code in (408,429) or exc.code>=500
+            if not retryable or attempt==2:raise
+            print('Public queue temporarily unavailable; retrying read',attempt+1)
+            time.sleep(2*(attempt+1))
     if len(data)>1024*1024: raise ValueError('queue too large')
     return json.loads(data)['jobs']
 
