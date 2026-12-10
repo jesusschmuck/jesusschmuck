@@ -1,0 +1,29 @@
+name: Public shop quality
+on:
+  push:
+    branches: [shop-quality]
+    paths: ['requests/**', 'quality/**', '.github/workflows/shop-quality.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: public-shop-quality
+  cancel-in-progress: false
+jobs:
+  capture:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: shop-quality
+          persist-credentials: false
+      - name: Capture public pages with sandbox enabled
+        run: python3 quality/run.py
+      - name: Store public screenshots and report
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 quality/publish.py
