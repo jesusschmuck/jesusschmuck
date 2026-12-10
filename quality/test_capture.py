@@ -22,7 +22,7 @@ class Fixture(http.server.BaseHTTPRequestHandler):
             self.send_response(200);self.send_header('Content-Type','image/svg+xml');self.end_headers();self.wfile.write(data);return
         mode=path.strip('/')
         link='<a href="?attribute_colour=gold">Gold selection link</a>' if mode=='links' else ''
-        broken='<img width="80" height="80" src="/missing.svg" alt="known broken fixture">' if mode=='broken' else ''
+        broken='<img width="80" height="80" src="/missing.svg" alt="known broken fixture"><img width="80" height="80" src="https://outside.invalid/badge.svg" alt="policy-blocked fixture">' if mode=='broken' else ''
         html='''<!doctype html><meta name="viewport" content="width=device-width, initial-scale=1"><title>Isolated shop quality fixture</title>
 <style>body{margin:0;font:20px sans-serif}main{max-width:900px;margin:auto;padding:16px;box-sizing:border-box}.space{height:1700px}img{display:block}button,select{padding:10px}</style>
 <main><form class="variations_form"><select name="attribute_colour"><option value="">Select</option><option value="gold">Gold</option><option value="silver">Silver</option></select><input name="variation_id" value="0"><button type="button" class="single_add_to_cart_button" disabled>Cart</button></form>'''+link+'''
@@ -32,7 +32,7 @@ class Fixture(http.server.BaseHTTPRequestHandler):
 if(new URLSearchParams(location.search).get('attribute_colour')){s.value='gold';s.dispatchEvent(new Event('change',{bubbles:true}));}
 const io=new IntersectionObserver(items=>items.forEach(e=>{if(e.isIntersecting&&e.target.dataset.src){e.target.src=e.target.dataset.src;delete e.target.dataset.src;}}));io.observe(document.querySelector('.lazy'));
 fetch('https://outside.invalid/blocked').catch(()=>{});</script>'''
-        self.send_response(200);self.send_header('Content-Type','text/html');self.end_headers();self.wfile.write(html.encode())
+        self.send_response(200);self.send_header('Content-Type','text/html');self.end_headers();self.wfile.write((html if mode=='links' else html.replace('class="woocommerce-product-gallery"','class="custom-gallery"').replace('class="wp-post-image"','class="pdp-img wp-post-image"')).encode())
     def do_POST(self):
         global posts
         posts+=1;self.send_error(500)
@@ -61,6 +61,7 @@ try:
                     ok(summary['selection_help_verified'] is False,'controls do not prove absent help links')
                 image=c['checks']['image_checks']
                 ok(image['pending']==0,'scroll loads lazy image')
+                ok(image['blocked_by_policy']==(1 if mode=='broken' else 0),'policy-blocked external image is distinct from broken shop file')
                 ok(image['broken']==(1 if mode=='broken' else 0),'actual broken image detection')
                 ok(image['overall']==('fail' if mode=='broken' else 'pass'),'image status truthful')
                 ok(any(x['host']=='outside.invalid' for x in c['checks']['blocked_requests']),'off-origin request blocked')
@@ -71,6 +72,7 @@ try:
     ok(worker.evaluate_variant(link,state,manifest)['overall']=='not_verified','missing variant evidence unknown')
     state.update(variation_id=101,price_text='999,00 EUR',image_url=origin+'gold.svg',button_present=True,button_disabled=False)
     ok(worker.evaluate_variant(link,state,manifest)['price']=='fail','wrong price detected')
+    ok(worker.evaluate_variant(link,dict(state,image_url=''),manifest)['image']=='not_verified','missing image observation is not a confirmed mismatch')
     ok(worker.evaluate_variant(link,dict(state,price_text='29,99 EUR',button_disabled=True),manifest)['stock']=='fail','contradictory purchase state fails')
     ok(worker.evaluate_variant(link,dict(state,button_present=False),manifest)['stock']=='not_verified','absent button remains unknown')
     class LargeCapture:

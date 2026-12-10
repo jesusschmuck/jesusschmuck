@@ -3,7 +3,7 @@
 import argparse, base64, hashlib, ipaddress, json, os, re, select, shutil, socket, struct
 import subprocess, tempfile, time, urllib.parse, urllib.request
 
-VERSION = "1.2.1"
+VERSION = "1.2.2"
 DENIED = ("wp-admin", "wp-login", "wp-json", "checkout", "warenkorb", "/cart", "/kasse", "my-account", "mein-konto", "order-pay", "order-received")
 
 def origin(url):
@@ -156,7 +156,7 @@ const f=document.querySelector('form.variations_form');if(!f)return {form:false}
 const attrs=Object.fromEntries([...f.querySelectorAll('select[name^="attribute_"]')].map(e=>[e.name,e.value]));
 const id=Number(f.querySelector('[name="variation_id"]')?.value||0);
 const p=document.querySelector('.woocommerce-variation-price ins .amount')||document.querySelector('.woocommerce-variation-price .amount')||document.querySelector('.summary .price ins .amount')||document.querySelector('.summary .price .amount');
-const img=document.querySelector('.woocommerce-product-gallery img.wp-post-image');
+const img=document.querySelector('.woocommerce-product-gallery img.wp-post-image')||document.querySelector('.swiper-slide-active img.pdp-img')||document.querySelector('img.pdp-img.wp-post-image')||document.querySelector('img.wp-post-image');
 const stock=document.querySelector('.woocommerce-variation-availability .stock');
 const button=f.querySelector('.single_add_to_cart_button');
 return {form:true,attributes:attrs,variation_id:id,price_text:p?.textContent?.trim()||'',image_url:img?.getAttribute('data-large_image')||img?.currentSrc||img?.src||'',stock_text:stock?.textContent?.trim()||'',button_disabled:!!button?.disabled||!!button?.classList.contains('disabled'),button_present:!!button};
@@ -177,7 +177,7 @@ def evaluate_variant(link,state,manifest):
     if ',' in amount:amount=amount.replace('.','').replace(',','.')
     try:price='pass' if abs(float(amount)-float(variant['price']))<0.011 else 'fail'
     except ValueError:price='not_verified'
-    image='pass' if variant['image_url'] and image_identity(state.get('image_url',''))==image_identity(variant['image_url']) else ('fail' if variant['image_url'] else 'not_verified')
+    image=('pass' if image_identity(state['image_url'])==image_identity(variant['image_url']) else 'fail') if variant['image_url'] and state.get('image_url') else 'not_verified'
     stock=('pass' if (not state.get('button_disabled'))==bool(variant['in_stock']) else 'fail') if state.get('button_present') else 'not_verified'
     fields={'attributes':'pass' if attrs else 'fail','variation_id':'pass' if id_ok else 'fail','price':price,'image':image,'stock':stock}
     return fields|{'overall':'fail' if 'fail' in fields.values() else ('not_verified' if 'not_verified' in fields.values() else 'pass')}
@@ -218,10 +218,12 @@ def check_controls(cdp,manifest):
 
 IMAGE_CHECKS = r'''(() => {
 const imgs=[...document.images].filter(i=>{const r=i.getBoundingClientRect(),s=getComputedStyle(i);return r.width>4&&r.height>4&&r.right>0&&r.left<innerWidth&&r.top+scrollY<10000&&r.bottom+scrollY>0&&s.display!=='none'&&s.visibility!=='hidden'});
-const missing=imgs.filter(i=>i.complete&&i.naturalWidth===0);
+const failed=imgs.filter(i=>i.complete&&i.naturalWidth===0);
+const blocked=failed.filter(i=>{try{const u=new URL(i.currentSrc||i.src,location.href);return /^https?:$/.test(u.protocol)&&u.origin!==location.origin}catch(e){return false}});
+const missing=failed.filter(i=>!blocked.includes(i));
 const pending=imgs.filter(i=>!i.complete||(i.naturalWidth>0&&i.naturalWidth<=2&&!!(i.dataset.src||i.dataset.lazySrc||i.dataset.original)));
 const details=i=>({alt:i.alt.slice(0,100),complete:i.complete,natural_width:i.naturalWidth});
-return {scope:'captured_area',total:imgs.length,loaded:imgs.length-missing.length-pending.length,broken:missing.length,pending:pending.length,broken_images:missing.slice(0,20).map(details),pending_images:pending.slice(0,20).map(details),overall:missing.length?'fail':(pending.length||!imgs.length?'not_verified':'pass')};
+return {scope:'captured_area',total:imgs.length,loaded:imgs.length-missing.length-pending.length-blocked.length,broken:missing.length,pending:pending.length,blocked_by_policy:blocked.length,broken_images:missing.slice(0,20).map(details),pending_images:pending.slice(0,20).map(details),policy_blocked_images:blocked.slice(0,20).map(details),overall:missing.length?'fail':(pending.length||blocked.length||!imgs.length?'not_verified':'pass')};
 })()'''
 
 def prepare_images(cdp,height):
