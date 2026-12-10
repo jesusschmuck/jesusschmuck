@@ -3,7 +3,7 @@
 import argparse, base64, hashlib, ipaddress, json, os, re, select, shutil, socket, struct
 import subprocess, tempfile, time, urllib.parse, urllib.request
 
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 DENIED = ("wp-admin", "wp-login", "wp-json", "checkout", "warenkorb", "/cart", "/kasse", "my-account", "mein-konto", "order-pay", "order-received")
 
 def origin(url):
@@ -169,10 +169,10 @@ def image_identity(url):
 def evaluate_variant(link,state,manifest):
     wanted=link['attributes']; actual=state.get('attributes',{})
     attrs=bool(wanted or link['target_variation_id']) and all(actual.get(k)==v for k,v in wanted.items())
-    if link['target_variation_id']:attrs=attrs and state.get('variation_id')==link['target_variation_id']
     variant=next((v for v in manifest.get('variants',[]) if v['variation_id']==state.get('variation_id')),None)
-    if not variant:return {'attributes':'pass' if attrs else 'fail','variation_id':'not_verified','price':'not_verified','image':'not_verified','stock':'not_verified','overall':'not_verified'}
-    id_ok=attrs and all(not v or actual.get(k)==v for k,v in variant['attributes'].items())
+    if not state.get('form'):return {k:'not_verified' for k in ('attributes','variation_id','price','image','stock','overall')}
+    if not variant:return {'attributes':'pass' if attrs else 'fail','variation_id':'not_verified','price':'not_verified','image':'not_verified','stock':'not_verified','overall':'not_verified' if attrs else 'fail'}
+    id_ok=attrs and (not link['target_variation_id'] or state.get('variation_id')==link['target_variation_id']) and all(not v or actual.get(k)==v for k,v in variant['attributes'].items())
     amount=re.sub(r'[^0-9,.]','',state.get('price_text',''))
     if ',' in amount:amount=amount.replace('.','').replace(',','.')
     try:price='pass' if abs(float(amount)-float(variant['price']))<0.011 else 'fail'
@@ -188,13 +188,52 @@ def check_links(cdp,args,manifest):
     for link in listing['links']:
         # Navigate by clicking the real exact public selection-help link; never a purchase button.
         expression='(() => {const a=[...document.querySelectorAll("a[href]")].find(a=>a.href==='+json.dumps(link['href'])+');if(!a)return false;a.click();return true;})()'
-        clicked=cdp.call('Runtime.evaluate',{'expression':expression,'returnByValue':True})
+        clicked=cdp.call('Runtime.evaluate',{'expression':expression,'returnByValue':True})['result'].get('value',False)
         cdp.pump(2)
         state=cdp.call('Runtime.evaluate',{'expression':VARIANT_STATE,'returnByValue':True})['result']['value']
-        check={'href':link['href'],'expected_attributes':link['attributes'],'observed':state,'checks':evaluate_variant(link,state,manifest)}
+        check={'href':link['href'],'method':'selection_help_link','interaction_verified':clicked is True,'expected_attributes':link['attributes'],'observed':state,'checks':evaluate_variant(link,state,manifest) if clicked else {k:'not_verified' for k in ('attributes','variation_id','price','image','stock','overall')}}
         checks.append(check)
+    if not listing['total']:
+        return check_controls(cdp,manifest)
     counts={s:sum(c['checks']['overall']==s for c in checks) for s in ('pass','fail','not_verified')}
-    return checks, {'total_links':listing['total'],'tested_links':len(checks),'truncated':listing['total']>len(checks),'results':counts,'overall':'fail' if counts['fail'] else ('not_verified' if not checks or counts['not_verified'] or listing['total']>len(checks) else 'pass')}
+    return checks, {'method':'selection_help_links','total_links':listing['total'],'tested_links':len(checks),'truncated':listing['total']>len(checks),'results':counts,'overall':'fail' if counts['fail'] else ('not_verified' if not checks or counts['not_verified'] or listing['total']>len(checks) else 'pass')}
+
+def check_controls(cdp,manifest):
+    controls=cdp.call('Runtime.evaluate',{'expression':r'''(() => Object.fromEntries([...document.querySelectorAll('form.variations_form select[name^="attribute_"]')].map(s=>[s.name,[...s.options].filter(o=>o.value).map(o=>o.value)])))()''','returnByValue':True})['result']['value']
+    variants=manifest.get('variants',[])
+    plans=[v for v in variants if controls and all(v['attributes'].get(k) in values for k,values in controls.items())]
+    checks=[]
+    for variant in plans[:12]:
+        wanted={k:variant['attributes'][k] for k in controls}
+        expression='''(() => {const wanted='''+json.dumps(wanted)+''';const form=document.querySelector('form.variations_form');if(!form)return false;const selects=[...form.querySelectorAll('select[name^="attribute_"]')];for(const s of selects){if(![...s.options].some(o=>o.value===wanted[s.name]))return false;}for(const s of selects)s.value='';for(const s of selects)s.value=wanted[s.name];for(const s of selects){if(window.jQuery)window.jQuery(s).trigger('change');else s.dispatchEvent(new Event('change',{bubbles:true}));}return true;})()'''
+        interacted=cdp.call('Runtime.evaluate',{'expression':expression,'returnByValue':True})['result'].get('value',False)
+        cdp.pump(2)
+        state=cdp.call('Runtime.evaluate',{'expression':VARIANT_STATE,'returnByValue':True})['result']['value']
+        link={'attributes':wanted,'target_variation_id':variant['variation_id']}
+        result=evaluate_variant(link,state,manifest) if interacted else {k:'not_verified' for k in ('attributes','variation_id','price','image','stock','overall')}
+        checks.append({'method':'variation_controls','interaction_verified':interacted is True,'expected_attributes':wanted,'expected_variation_id':variant['variation_id'],'observed':state,'checks':result})
+    counts={s:sum(c['checks']['overall']==s for c in checks) for s in ('pass','fail','not_verified')}
+    incomplete=len(checks)!=len(variants) or not checks
+    return checks, {'method':'variation_controls','total_links':0,'tested_links':0,'selection_help_verified':False,'total_variants':len(variants),'tested_variants':len(checks),'truncated':len(plans)>12,'results':counts,'overall':'fail' if counts['fail'] else ('not_verified' if incomplete or counts['not_verified'] else 'pass')}
+
+IMAGE_CHECKS = r'''(() => {
+const imgs=[...document.images].filter(i=>{const r=i.getBoundingClientRect(),s=getComputedStyle(i);return r.width>4&&r.height>4&&r.right>0&&r.left<innerWidth&&r.top+scrollY<10000&&r.bottom+scrollY>0&&s.display!=='none'&&s.visibility!=='hidden'});
+const missing=imgs.filter(i=>i.complete&&i.naturalWidth===0);
+const pending=imgs.filter(i=>!i.complete||(i.naturalWidth>0&&i.naturalWidth<=2&&!!(i.dataset.src||i.dataset.lazySrc||i.dataset.original)));
+const details=i=>({alt:i.alt.slice(0,100),complete:i.complete,natural_width:i.naturalWidth});
+return {scope:'captured_area',total:imgs.length,loaded:imgs.length-missing.length-pending.length,broken:missing.length,pending:pending.length,broken_images:missing.slice(0,20).map(details),pending_images:pending.slice(0,20).map(details),overall:missing.length?'fail':(pending.length||!imgs.length?'not_verified':'pass')};
+})()'''
+
+def prepare_images(cdp,height):
+    # Scroll through the bounded capture area to trigger ordinary lazy loading.
+    # No rewriting src attributes and no purchases or form submission.
+    for y in range(0,10000,max(400,int(height*.8))):
+        page_height=cdp.call('Runtime.evaluate',{'expression':'Math.max(document.documentElement.scrollHeight,document.body.scrollHeight)','returnByValue':True})['result']['value']
+        if y>=page_height:break
+        cdp.call('Runtime.evaluate',{'expression':'window.scrollTo(0,'+str(y)+')'})
+        cdp.pump(.3)
+    cdp.call('Runtime.evaluate',{'expression':'window.scrollTo(0,0)'})
+    cdp.pump(1)
 
 def capture(args):
     validate_url(args.url, args.origin)
@@ -231,11 +270,15 @@ def capture(args):
             cdp.call("Emulation.setDeviceMetricsOverride", {"width": width, "height": height, "deviceScaleFactor": 1, "mobile": label=="mobile"})
             cdp.call("Page.navigate", {"url": args.url})
             cdp.pump(5)
+            prepare_images(cdp,height)
             variation_checks=None
             if args.scenario == "variation_selection":
                 variation_checks=check_links(cdp,args,manifest)
             cdp.call("Runtime.evaluate", {"expression": "document.fonts.ready", "awaitPromise": True, "returnByValue": True})
             checks = cdp.call("Runtime.evaluate", {"expression": INSPECT, "returnByValue": True})["result"]["value"]
+            # Variant selection may change the primary image: wait before measuring.
+            cdp.pump(.5)
+            checks['image_checks']=cdp.call('Runtime.evaluate',{'expression':IMAGE_CHECKS,'returnByValue':True})['result']['value']
             if variation_checks:
                 checks['variation_checks'],checks['variation_check_summary']=variation_checks
             if origin(checks["final_url"]) != origin(args.url):

@@ -20,6 +20,8 @@ jobs:
         with:
           ref: shop-quality
           persist-credentials: false
+      - name: Verify capture behavior against isolated fixture
+        run: python3 quality/test_capture.py
       - name: Capture public pages with sandbox enabled
         run: python3 quality/run.py
       - name: Store public screenshots and report
