@@ -1,0 +1,394 @@
+{
+  "worker_version": "1.1.0",
+  "job_id": "dec3bbb0b8be137c069be58e144ca021a9ae6480",
+  "url": "https://www.jesusschmuck.com/ruiyi-kreuzarmband-god-is-within-her/",
+  "scenario": "variation_selection",
+  "captures": [
+    {
+      "viewport": "mobile",
+      "width": 375,
+      "height": 10000,
+      "sha256": "29cdba4b284e57ab2ad88d2b54475539dec4d49124dda03889c3d54f9709ff63",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide swiper-slide-next"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "swiper-slide"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "wp-post-image"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": false,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "Kreuzarmband Damen Edelstahl – RUIYI mit Karte ✝️",
+        "final_url": "https://www.jesusschmuck.com/ruiyi-kreuzarmband-god-is-within-her/",
+        "full_height": 11044,
+        "variation_checks": [],
+        "variation_check_summary": {
+          "total_links": 0,
+          "tested_links": 0,
+          "truncated": false,
+          "results": {
+            "pass": 0,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "not_verified"
+        },
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "mobile.png"
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 7070,
+      "sha256": "8bf8dcd424237861890ebbd4c87148364cab59f0f4232b3943e7a92c428a2b8a",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": false,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "Kreuzarmband Damen Edelstahl – RUIYI mit Karte ✝️",
+        "final_url": "https://www.jesusschmuck.com/ruiyi-kreuzarmband-god-is-within-her/",
+        "full_height": 7070,
+        "variation_checks": [],
+        "variation_check_summary": {
+          "total_links": 0,
+          "tested_links": 0,
+          "truncated": false,
+          "results": {
+            "pass": 0,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "not_verified"
+        },
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          }
+        ],
+        "capture_height": 7070,
+        "truncated": false
+      },
+      "file": "desktop.png"
+    }
+  ],
+  "source_fingerprint": "9f37463d71f4db823f1e28a4c5fcb239717cb0f3ca1d935c5d2a9288ff99a474",
+  "runner": {
+    "provider": "github_actions",
+    "run_id": "48573372219",
+    "source_commit": "66b91ccf8854c795908cd29c9030f93f47b1f592",
+    "sandbox_disabled": false,
+    "authenticated": false,
+    "worker_sha256": "0f543bc7e836ae794c85cd0e46d0e78a309dee73072010d0195a36caa99ce7b6"
+  }
+}
