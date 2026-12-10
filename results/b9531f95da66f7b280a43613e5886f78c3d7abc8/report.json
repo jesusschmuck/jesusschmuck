@@ -1,0 +1,574 @@
+{
+  "worker_version": "1.2.1",
+  "job_id": "b9531f95da66f7b280a43613e5886f78c3d7abc8",
+  "url": "https://www.jesusschmuck.com/thaddaeus-hufeisen-charm-925-silber/",
+  "scenario": "variation_selection",
+  "captures": [
+    {
+      "viewport": "mobile",
+      "width": 375,
+      "height": 10000,
+      "sha256": "e96e75b62394fa8edfb619ec17e9718a2d9f637a9739c086b3436465115e3969",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": "breadcrumb-separator"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": "breadcrumb-separator"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide swiper-slide-next"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "Thaddaeus Hufeisen Anhänger Silber 🍀 2 Befestigungen",
+        "final_url": "https://www.jesusschmuck.com/thaddaeus-hufeisen-charm-925-silber/",
+        "full_height": 12692,
+        "variation_checks": [
+          {
+            "method": "variation_controls",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "lobster-clasp"
+            },
+            "expected_variation_id": 23659,
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "lobster-clasp"
+              },
+              "variation_id": 23659,
+              "price_text": "29,99 €",
+              "image_url": "",
+              "stock_text": "48 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "fail",
+              "stock": "pass",
+              "overall": "fail"
+            }
+          },
+          {
+            "method": "variation_controls",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "ring"
+            },
+            "expected_variation_id": 23660,
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "ring"
+              },
+              "variation_id": 23660,
+              "price_text": "29,99 €",
+              "image_url": "",
+              "stock_text": "6 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "fail",
+              "stock": "pass",
+              "overall": "fail"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "variation_controls",
+          "total_links": 0,
+          "tested_links": 0,
+          "selection_help_verified": false,
+          "total_variants": 2,
+          "tested_variants": 2,
+          "truncated": false,
+          "results": {
+            "pass": 0,
+            "fail": 2,
+            "not_verified": 0
+          },
+          "overall": "fail"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 11,
+          "loaded": 11,
+          "broken": 0,
+          "pending": 0,
+          "broken_images": [],
+          "pending_images": [],
+          "overall": "pass",
+          "scope_height": 10000
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "mobile.png"
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 8163,
+      "sha256": "8076d7b2335aa50000947b023dbbcefbb88b298a5dd43afbeca059023b6ced87",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "Thaddaeus Hufeisen Anhänger Silber 🍀 2 Befestigungen",
+        "final_url": "https://www.jesusschmuck.com/thaddaeus-hufeisen-charm-925-silber/",
+        "full_height": 8163,
+        "variation_checks": [
+          {
+            "method": "variation_controls",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "lobster-clasp"
+            },
+            "expected_variation_id": 23659,
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "lobster-clasp"
+              },
+              "variation_id": 23659,
+              "price_text": "29,99 €",
+              "image_url": "",
+              "stock_text": "48 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "fail",
+              "stock": "pass",
+              "overall": "fail"
+            }
+          },
+          {
+            "method": "variation_controls",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "ring"
+            },
+            "expected_variation_id": 23660,
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "ring"
+              },
+              "variation_id": 23660,
+              "price_text": "29,99 €",
+              "image_url": "",
+              "stock_text": "6 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "fail",
+              "stock": "pass",
+              "overall": "fail"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "variation_controls",
+          "total_links": 0,
+          "tested_links": 0,
+          "selection_help_verified": false,
+          "total_variants": 2,
+          "tested_variants": 2,
+          "truncated": false,
+          "results": {
+            "pass": 0,
+            "fail": 2,
+            "not_verified": 0
+          },
+          "overall": "fail"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 25,
+          "loaded": 24,
+          "broken": 1,
+          "pending": 0,
+          "broken_images": [
+            {
+              "alt": "Erfahrungen & Bewertungen zu Jesusschmuck",
+              "complete": true,
+              "natural_width": 0
+            }
+          ],
+          "pending_images": [],
+          "overall": "fail",
+          "scope_height": 8163
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 8163,
+        "truncated": false
+      },
+      "file": "desktop.png"
+    }
+  ],
+  "source_fingerprint": "50c8743609eb3f4a689756baa50b8be6e743fc4970a549613f4a5eb80522b3fd",
+  "runner": {
+    "provider": "github_actions",
+    "run_id": "48580031454",
+    "source_commit": "4e3e58ff1202f47c349430e02e00aea0389b43bd",
+    "sandbox_disabled": false,
+    "authenticated": false,
+    "worker_sha256": "83bc01af3274ce026cfdff1b33a81c101c069e235d647847ab370455f37b13d0"
+  }
+}
