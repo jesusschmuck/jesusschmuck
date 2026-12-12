@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "fce3e2412dd342f02a4bcb0571f9f1172322bc33",
+  "url": "https://www.jesusschmuck.com/benedikt-wandkruzifix-metall-19-cm/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "25079e5cb7f55fa4acf420326e4705492dee7c927589f065da18caa3b80a9cc4",
+  "run_id": "48908253189",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797036510,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

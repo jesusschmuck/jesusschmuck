@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "f9fc173ca279364f101d976ff4c73d4407edc8c2",
+  "url": "https://www.jesusschmuck.com/thaddaeus-dreifach-charm-kreuz-herz-anker-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "d9213425b5c2d7e2387f460af187c3f46448afa0f0c86af1d9d91135eaff5f27",
+  "run_id": "48908253189",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797036510,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

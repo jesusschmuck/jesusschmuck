@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "3b77b640e944e9e0a2115854a91a3014ce7588dc",
+  "url": "https://www.jesusschmuck.com/eudora-benedikt-kruzifixring-925-silber-verstellbar/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "0c964e53d6898f594e4bdfb3e8ea87b75c0fd32816ee3b26089592d7890a5927",
+  "run_id": "48908253189",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797036510,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
