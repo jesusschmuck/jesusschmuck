@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "aad0a3869a7dc1b5d0b7d367fa3b56c1244c1bee",
+  "url": "https://www.jesusschmuck.com/eudora-ichthys-kreuzring-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "c3618fdf22084db14159dfff48534e713ee7f921d4d9c9255ae60160822d26ef",
+  "run_id": "48989513755",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797088170,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

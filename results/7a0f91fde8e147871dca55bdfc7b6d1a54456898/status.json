@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "7a0f91fde8e147871dca55bdfc7b6d1a54456898",
+  "url": "https://www.jesusschmuck.com/eudora-marienring-guadalupe-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "66679d509a9e8c1968d2836326f0e4615ac20f769aa4d57e8c99277d7c096cb6",
+  "run_id": "48989513755",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797088170,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
