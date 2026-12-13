@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "e0a94fe656187a9799d30c7af4b41f06c13005d1",
+  "url": "https://www.jesusschmuck.com/thaddaeus-langer-kreuz-charm-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "42cb211c5b4dc0d1d818150b3e5aac16cc918806b91ece1f7fcbfc803532b465",
+  "run_id": "49165173405",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797196804,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

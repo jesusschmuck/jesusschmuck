@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "1374cbeed49fab71633898e654f1932b668dca78",
+  "url": "https://www.jesusschmuck.com/thaddaeus-schwert-siegelring-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "f29b3c84265a8abd8a075a0f2ff5a9235b40ea86699a519da0aa2e7326ce0b02",
+  "run_id": "49165173405",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797196804,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
