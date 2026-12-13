@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "65a41aeadf95f56b97ed2fb72377e42a8b12e500",
+  "url": "https://www.jesusschmuck.com/wostu-silberarmband-925-9-designs/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "d4c5f445c13a0ceb6c9ba014ed4070d8b85790818c1abc5dbd2c42030e25d4f4",
+  "run_id": "49074324262",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797141654,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

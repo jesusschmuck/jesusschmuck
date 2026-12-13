@@ -1,0 +1,364 @@
+{
+  "worker_version": "1.2.2",
+  "job_id": "908a9745c5708c6318c90676aced996e9ac3d1c2",
+  "url": "https://www.jesusschmuck.com/thaddaeus-kreuzanhaenger-nieten-totenkopf-925-silber/",
+  "scenario": "initial",
+  "captures": [
+    {
+      "viewport": "mobile",
+      "width": 375,
+      "height": 10000,
+      "sha256": "58e375a3547a755e0838b5fa660650a17e49e85896eb38c290c8fbae79eb3dd4",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": "breadcrumb-separator"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": "breadcrumb-separator"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "swiper-slide "
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "swiper-slide "
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "product type-product post-13195 status-publish instock product_cat-christlich product_cat-damen product_tag-bedeutungsschmuck product_tag-modeschmuck product_ta"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "woocommerce-image__wrapper"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "woocommerce-LoopProduct-link woocommerce-loop-product__link"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "shoptimizer-plp-carousel-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "shoptimizer-plp-image-wrapper"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "attachment-woocommerce_thumbnail size-woocommerce_thumbnail"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "woocommerce-card__header"
+          },
+          {
+            "tag": "P",
+            "id": "",
+            "class": "product__categories"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          }
+        ],
+        "variation_selects": 0,
+        "variation_selected": false,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "Thaddaeus Kreuzanhänger 925 Silber | Nieten & Totenkopf",
+        "final_url": "https://www.jesusschmuck.com/thaddaeus-kreuzanhaenger-nieten-totenkopf-925-silber/",
+        "full_height": 12532,
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 13,
+          "loaded": 13,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 0,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [],
+          "overall": "pass",
+          "scope_height": 10000
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "mobile.png"
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 7954,
+      "sha256": "ffd2ed1a545ee1c3216a7e87c955e6aa386b4d8543558d9c9bf31ac2f0ea5714",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          }
+        ],
+        "variation_selects": 0,
+        "variation_selected": false,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "Thaddaeus Kreuzanhänger 925 Silber | Nieten & Totenkopf",
+        "final_url": "https://www.jesusschmuck.com/thaddaeus-kreuzanhaenger-nieten-totenkopf-925-silber/",
+        "full_height": 7954,
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 27,
+          "loaded": 26,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 1,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [
+            {
+              "alt": "Erfahrungen & Bewertungen zu Jesusschmuck",
+              "complete": true,
+              "natural_width": 0
+            }
+          ],
+          "overall": "not_verified",
+          "scope_height": 7954
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 7954,
+        "truncated": false
+      },
+      "file": "desktop.png"
+    }
+  ],
+  "source_fingerprint": "de48a8cf77ed08db7a640cd9f02f381d9897b1bf8b5dcd14b4550a72ba402854",
+  "runner": {
+    "provider": "github_actions",
+    "run_id": "49074324262",
+    "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+    "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+    "sandbox_disabled": false,
+    "authenticated": false
+  }
+}

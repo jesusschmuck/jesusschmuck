@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "908a9745c5708c6318c90676aced996e9ac3d1c2",
+  "url": "https://www.jesusschmuck.com/thaddaeus-kreuzanhaenger-nieten-totenkopf-925-silber/",
+  "scenario": "initial",
+  "source_fingerprint": "de48a8cf77ed08db7a640cd9f02f381d9897b1bf8b5dcd14b4550a72ba402854",
+  "run_id": "49074324262",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797141654,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

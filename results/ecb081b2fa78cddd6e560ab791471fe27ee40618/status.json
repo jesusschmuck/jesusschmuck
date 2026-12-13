@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "ecb081b2fa78cddd6e560ab791471fe27ee40618",
+  "url": "https://www.jesusschmuck.com/orsa-engelsfluegelkette-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "75b72e25d4355b139dbf6c1d4ccf7d73410686f673932621795466dad3413deb",
+  "run_id": "49074324262",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797141654,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
