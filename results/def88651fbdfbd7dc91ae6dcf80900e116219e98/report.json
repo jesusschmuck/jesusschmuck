@@ -1,0 +1,725 @@
+{
+  "worker_version": "1.2.2",
+  "job_id": "def88651fbdfbd7dc91ae6dcf80900e116219e98",
+  "url": "https://www.jesusschmuck.com/eudora-lebensbaum-anhaenger-925-silber-tuerkisfarben/",
+  "scenario": "variation_selection",
+  "captures": [
+    {
+      "viewport": "mobile",
+      "width": 375,
+      "height": 10000,
+      "sha256": "ff35b835783f61c18ab428e2b34f1d9547f150b3c4c896512c9df9f11a294e9d",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": "breadcrumb-separator"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": "breadcrumb-separator"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide swiper-slide-next"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "🌳 Lebensbaum Anhänger 925 Silber | Eudora",
+        "final_url": "https://www.jesusschmuck.com/eudora-lebensbaum-anhaenger-925-silber-tuerkisfarben/?attribute_pa_edelsteinfarbe=with-24inch-chain#shoptimizer-sticky-anchor",
+        "full_height": 14211,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/eudora-lebensbaum-anhaenger-925-silber-tuerkisfarben/?attribute_pa_edelsteinfarbe=only-pendant-4#shoptimizer-sticky-anchor",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "only-pendant-4"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "only-pendant-4"
+              },
+              "variation_id": 24487,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sd2364950bd254433845969e4cabc7543a.webp",
+              "stock_text": "5 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/eudora-lebensbaum-anhaenger-925-silber-tuerkisfarben/?attribute_pa_edelsteinfarbe=with-18inch-chain#shoptimizer-sticky-anchor",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "with-18inch-chain"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "with-18inch-chain"
+              },
+              "variation_id": 24488,
+              "price_text": "84,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S07a4447095464e89886a916b871612a7J.webp",
+              "stock_text": "4 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/eudora-lebensbaum-anhaenger-925-silber-tuerkisfarben/?attribute_pa_edelsteinfarbe=with-20inch-chain#shoptimizer-sticky-anchor",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "with-20inch-chain"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "with-20inch-chain"
+              },
+              "variation_id": 24489,
+              "price_text": "89,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S07a4447095464e89886a916b871612a7J.webp",
+              "stock_text": "3 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/eudora-lebensbaum-anhaenger-925-silber-tuerkisfarben/?attribute_pa_edelsteinfarbe=with-24inch-chain#shoptimizer-sticky-anchor",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "with-24inch-chain"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "with-24inch-chain"
+              },
+              "variation_id": 24490,
+              "price_text": "74,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-A71614344ce5d408c9a85090b879decba9.webp",
+              "stock_text": "2 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 4,
+          "tested_links": 4,
+          "truncated": false,
+          "results": {
+            "pass": 4,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "pass"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 15,
+          "loaded": 15,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 0,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [],
+          "overall": "pass",
+          "scope_height": 10000
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "mobile.png"
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 8643,
+      "sha256": "b9cdd3b774f13a7cdcf905b5f4fd5aef7be6f68062eefd8129186dbec3328d17",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "🌳 Lebensbaum Anhänger 925 Silber | Eudora",
+        "final_url": "https://www.jesusschmuck.com/eudora-lebensbaum-anhaenger-925-silber-tuerkisfarben/?attribute_pa_edelsteinfarbe=with-24inch-chain#shoptimizer-sticky-anchor",
+        "full_height": 8643,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/eudora-lebensbaum-anhaenger-925-silber-tuerkisfarben/?attribute_pa_edelsteinfarbe=only-pendant-4#shoptimizer-sticky-anchor",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "only-pendant-4"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "only-pendant-4"
+              },
+              "variation_id": 24487,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sd2364950bd254433845969e4cabc7543a.webp",
+              "stock_text": "5 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/eudora-lebensbaum-anhaenger-925-silber-tuerkisfarben/?attribute_pa_edelsteinfarbe=with-18inch-chain#shoptimizer-sticky-anchor",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "with-18inch-chain"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "with-18inch-chain"
+              },
+              "variation_id": 24488,
+              "price_text": "84,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S07a4447095464e89886a916b871612a7J.webp",
+              "stock_text": "4 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/eudora-lebensbaum-anhaenger-925-silber-tuerkisfarben/?attribute_pa_edelsteinfarbe=with-20inch-chain#shoptimizer-sticky-anchor",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "with-20inch-chain"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "with-20inch-chain"
+              },
+              "variation_id": 24489,
+              "price_text": "89,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S07a4447095464e89886a916b871612a7J.webp",
+              "stock_text": "3 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/eudora-lebensbaum-anhaenger-925-silber-tuerkisfarben/?attribute_pa_edelsteinfarbe=with-24inch-chain#shoptimizer-sticky-anchor",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "with-24inch-chain"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "with-24inch-chain"
+              },
+              "variation_id": 24490,
+              "price_text": "74,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-A71614344ce5d408c9a85090b879decba9.webp",
+              "stock_text": "2 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 4,
+          "tested_links": 4,
+          "truncated": false,
+          "results": {
+            "pass": 4,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "pass"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 31,
+          "loaded": 30,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 1,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [
+            {
+              "alt": "Erfahrungen & Bewertungen zu Jesusschmuck",
+              "complete": true,
+              "natural_width": 0
+            }
+          ],
+          "overall": "not_verified",
+          "scope_height": 8643
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 8643,
+        "truncated": false
+      },
+      "file": "desktop.png"
+    }
+  ],
+  "source_fingerprint": "118b0114f3dabb550e4158f6b3e21b02eb45595cd2f9ef8b2c93cdcc80a43672",
+  "runner": {
+    "provider": "github_actions",
+    "run_id": "49255503454",
+    "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+    "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+    "sandbox_disabled": false,
+    "authenticated": false
+  }
+}

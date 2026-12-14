@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "c9be06f1e98472cbcffca30d4e6b0cac4cf94e7c",
+  "url": "https://www.jesusschmuck.com/rinntin-schneeflocken-ohrstecker-925-silber-moissanit/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "49c4c16735dc4b77a24f151a191f19e3b9ff72d934885c98ca9cf5c311c035ba",
+  "run_id": "49255503454",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797240920,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

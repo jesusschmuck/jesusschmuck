@@ -1,0 +1,288 @@
+{
+  "worker_version": "1.2.2",
+  "job_id": "f08e8f2d9530a78d334aed57a10065151af728bf",
+  "url": "https://www.jesusschmuck.com/produkt-schlagwort/schmuck-geschenk-zum-geburtstag-edle-ringe/",
+  "scenario": "initial",
+  "captures": [
+    {
+      "viewport": "mobile",
+      "width": 375,
+      "height": 10000,
+      "sha256": "d22ed8eb2652c57cab6f8528fbaa46e09136ac2f755ca7f42d7e61d7aebc4370",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "TABLE",
+            "id": "",
+            "class": "js-product-table"
+          },
+          {
+            "tag": "THEAD",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "TR",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "TH",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "TBODY",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "TR",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "TD",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "TR",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "TD",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "TR",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "TD",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "TR",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "TD",
+            "id": "",
+            "class": ""
+          }
+        ],
+        "variation_selects": 0,
+        "variation_selected": false,
+        "button_states": [],
+        "document_title": "🎁 Ringe zum Geburtstag – Schmuck mit Bedeutung",
+        "final_url": "https://www.jesusschmuck.com/produkt-schlagwort/schmuck-geschenk-zum-geburtstag-edle-ringe/",
+        "full_height": 11469,
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 11,
+          "loaded": 11,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 0,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [],
+          "overall": "pass",
+          "scope_height": 10000
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "mobile.png"
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 7292,
+      "sha256": "bb78a73e1f7da9e1a31b92aa96fe9d3d04834b6a7d936dce6ccb1c2764c395c4",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          }
+        ],
+        "variation_selects": 0,
+        "variation_selected": false,
+        "button_states": [],
+        "document_title": "🎁 Ringe zum Geburtstag – Schmuck mit Bedeutung",
+        "final_url": "https://www.jesusschmuck.com/produkt-schlagwort/schmuck-geschenk-zum-geburtstag-edle-ringe/",
+        "full_height": 7292,
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 20,
+          "loaded": 19,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 1,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [
+            {
+              "alt": "Erfahrungen & Bewertungen zu Jesusschmuck",
+              "complete": true,
+              "natural_width": 0
+            }
+          ],
+          "overall": "not_verified",
+          "scope_height": 7292
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 7292,
+        "truncated": false
+      },
+      "file": "desktop.png"
+    }
+  ],
+  "source_fingerprint": "32cdff233fa3389c2adba9d5c946f0970fcfd85b75808baf962d2de4520f65a5",
+  "runner": {
+    "provider": "github_actions",
+    "run_id": "49255503454",
+    "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+    "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+    "sandbox_disabled": false,
+    "authenticated": false
+  }
+}
