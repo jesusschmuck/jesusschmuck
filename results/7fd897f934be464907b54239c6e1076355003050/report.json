@@ -1,0 +1,482 @@
+{
+  "worker_version": "1.2.2",
+  "job_id": "7fd897f934be464907b54239c6e1076355003050",
+  "url": "https://www.jesusschmuck.com/mossanrappr-schneeflocken-kette-moissanit-60-cm/",
+  "scenario": "variation_selection",
+  "captures": [
+    {
+      "viewport": "mobile",
+      "width": 375,
+      "height": 10000,
+      "sha256": "fffffcd3482b3515f920af9d1e49f2efabc24be4cd82f6de7c3ab1bf1da9c2e3",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": "breadcrumb-separator"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide swiper-slide-next"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "product type-product post-15936 status-publish instock product_cat-damen product_cat-verschiedene product_tag-geschenk-fuer-schwester product_tag-kleines-gesche"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "woocommerce-image__wrapper"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "woocommerce-LoopProduct-link woocommerce-loop-product__link"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "shoptimizer-plp-carousel-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "shoptimizer-plp-image-wrapper"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "attachment-woocommerce_thumbnail size-woocommerce_thumbnail"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "❄️ Schneeflocken-Kette Moissanit | MossanRappr",
+        "final_url": "https://www.jesusschmuck.com/mossanrappr-schneeflocken-kette-moissanit-60-cm/?attribute_pa_edelsteinfarbe=steel-chain-5#shoptimizer-sticky-anchor",
+        "full_height": 11808,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/mossanrappr-schneeflocken-kette-moissanit-60-cm/?attribute_pa_edelsteinfarbe=steel-chain-5#shoptimizer-sticky-anchor",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "steel-chain-5"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "steel-chain-5"
+              },
+              "variation_id": 24502,
+              "price_text": "149,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S1060bde39cd34f8c8ceac119614ad4e0W.webp",
+              "stock_text": "481 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 1,
+          "tested_links": 1,
+          "truncated": false,
+          "results": {
+            "pass": 1,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "pass"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 13,
+          "loaded": 13,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 0,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [],
+          "overall": "pass",
+          "scope_height": 10000
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "mobile.png"
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 8124,
+      "sha256": "c8586d7c91ae533cc8511a36efafe0f3084dddac807040f8ddea2ad742056c9a",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "❄️ Schneeflocken-Kette Moissanit | MossanRappr",
+        "final_url": "https://www.jesusschmuck.com/mossanrappr-schneeflocken-kette-moissanit-60-cm/?attribute_pa_edelsteinfarbe=steel-chain-5#shoptimizer-sticky-anchor",
+        "full_height": 8124,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/mossanrappr-schneeflocken-kette-moissanit-60-cm/?attribute_pa_edelsteinfarbe=steel-chain-5#shoptimizer-sticky-anchor",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "steel-chain-5"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "steel-chain-5"
+              },
+              "variation_id": 24502,
+              "price_text": "149,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S1060bde39cd34f8c8ceac119614ad4e0W.webp",
+              "stock_text": "481 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 1,
+          "tested_links": 1,
+          "truncated": false,
+          "results": {
+            "pass": 1,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "pass"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 24,
+          "loaded": 23,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 1,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [
+            {
+              "alt": "Erfahrungen & Bewertungen zu Jesusschmuck",
+              "complete": true,
+              "natural_width": 0
+            }
+          ],
+          "overall": "not_verified",
+          "scope_height": 8124
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 8124,
+        "truncated": false
+      },
+      "file": "desktop.png"
+    }
+  ],
+  "source_fingerprint": "c06191a72d575484db1421ad721d7eeb16be435ad22c1d11cdf72779c95c76eb",
+  "runner": {
+    "provider": "github_actions",
+    "run_id": "49483876292",
+    "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+    "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+    "sandbox_disabled": false,
+    "authenticated": false
+  }
+}

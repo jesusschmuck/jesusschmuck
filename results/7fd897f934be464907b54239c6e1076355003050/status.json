@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "7fd897f934be464907b54239c6e1076355003050",
+  "url": "https://www.jesusschmuck.com/mossanrappr-schneeflocken-kette-moissanit-60-cm/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "c06191a72d575484db1421ad721d7eeb16be435ad22c1d11cdf72779c95c76eb",
+  "run_id": "49483876292",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797318037,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
