@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "d8f9e6e6083a1f380e150b502dc2534131fb70d9",
+  "url": "https://www.jesusschmuck.com/orsa-moissanit-herzkette-925-silber-45-cm/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "478bc58819fd2ae379ebddc4b27da99c40ab6cbe1491ba05188182d88a57b1fa",
+  "run_id": "49816146184",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797430322,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

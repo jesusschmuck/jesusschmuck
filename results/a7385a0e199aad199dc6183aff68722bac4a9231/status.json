@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "a7385a0e199aad199dc6183aff68722bac4a9231",
+  "url": "https://www.jesusschmuck.com/orsa-engelsfluegelkette-tropfenstein-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "404b8b061b57714a78649725fc472f187e14cc96b8e577c308a84115c209fc4d",
+  "run_id": "49816146184",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797430322,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
