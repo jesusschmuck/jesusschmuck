@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "0672b74cdf13f6aa1c7c0e9cc07f3278373f724b",
+  "url": "https://www.jesusschmuck.com/eudora-guadalupe-siegelring-925-silber/",
+  "scenario": "initial",
+  "source_fingerprint": "975ef85c737dc2f63857c0beff9eb27c00e1eac9e014b29d05f0fecde050818c",
+  "run_id": "49918266911",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797459340,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

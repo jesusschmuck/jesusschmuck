@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "f067aea7afb95fb819b1c62b60077608c49c0705",
+  "url": "https://www.jesusschmuck.com/wostu-fledermausring-herz-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "dd20cd783bf9bd5f18bb03e85eb0b1f83d306fb2db46568fea0abc132f2a7921",
+  "run_id": "49918266911",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797459340,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

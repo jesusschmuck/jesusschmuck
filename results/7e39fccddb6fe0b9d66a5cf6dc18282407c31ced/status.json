@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "7e39fccddb6fe0b9d66a5cf6dc18282407c31ced",
+  "url": "https://www.jesusschmuck.com/alizero-drehring-this-too-shall-pass-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "0fb80432b947e7423a949fe5fc4c0be476f8659bfd2cc1d215b1cb035cdf91fc",
+  "run_id": "49918266911",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797459340,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
