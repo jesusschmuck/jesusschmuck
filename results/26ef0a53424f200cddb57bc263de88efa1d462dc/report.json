@@ -1,0 +1,493 @@
+{
+  "worker_version": "1.2.2",
+  "job_id": "26ef0a53424f200cddb57bc263de88efa1d462dc",
+  "url": "https://www.jesusschmuck.com/orsa-naturstein-kreuzarmband-schwarz-165-cm/",
+  "scenario": "variation_selection",
+  "captures": [
+    {
+      "viewport": "mobile",
+      "width": 375,
+      "height": 10000,
+      "sha256": "53413924e17fd50a0a0b96035c6bb98bd55f72f8ebde858f64a96888f60529c5",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide swiper-slide-next"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "swiper-slide"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "product type-product post-11229 status-publish instock product_cat-christlich-unisex product_tag-adventsgeschenk-schmuck product_tag-christlich product_tag-kett"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "woocommerce-image__wrapper"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "woocommerce-LoopProduct-link woocommerce-loop-product__link"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "✝️ Schwarzes Naturstein-Kreuzarmband | ORSA JEWELS",
+        "final_url": "https://www.jesusschmuck.com/orsa-naturstein-kreuzarmband-schwarz-165-cm/?attribute_pa_edelsteinfarbe=gmb80-ws#shoptimizer-sticky-anchor",
+        "full_height": 12239,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/orsa-naturstein-kreuzarmband-schwarz-165-cm/?attribute_pa_edelsteinfarbe=gmb80-ws#shoptimizer-sticky-anchor",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "gmb80-ws"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "gmb80-ws"
+              },
+              "variation_id": 24536,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Scf418d64ccd243899e622f143d92c738D.webp",
+              "stock_text": "499 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 1,
+          "tested_links": 1,
+          "truncated": false,
+          "results": {
+            "pass": 1,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "pass"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 14,
+          "loaded": 14,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 0,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [],
+          "overall": "pass",
+          "scope_height": 10000
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "mobile.png"
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 8188,
+      "sha256": "0f684202f49fc229ed53a830c3664239c246aa323fb65bf1db91f1a6036cf0fc",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "✝️ Schwarzes Naturstein-Kreuzarmband | ORSA JEWELS",
+        "final_url": "https://www.jesusschmuck.com/orsa-naturstein-kreuzarmband-schwarz-165-cm/?attribute_pa_edelsteinfarbe=gmb80-ws#shoptimizer-sticky-anchor",
+        "full_height": 8188,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/orsa-naturstein-kreuzarmband-schwarz-165-cm/?attribute_pa_edelsteinfarbe=gmb80-ws#shoptimizer-sticky-anchor",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "gmb80-ws"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "gmb80-ws"
+              },
+              "variation_id": 24536,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Scf418d64ccd243899e622f143d92c738D.webp",
+              "stock_text": "499 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 1,
+          "tested_links": 1,
+          "truncated": false,
+          "results": {
+            "pass": 1,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "pass"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 25,
+          "loaded": 24,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 1,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [
+            {
+              "alt": "Erfahrungen & Bewertungen zu Jesusschmuck",
+              "complete": true,
+              "natural_width": 0
+            }
+          ],
+          "overall": "not_verified",
+          "scope_height": 8188
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 8188,
+        "truncated": false
+      },
+      "file": "desktop.png"
+    }
+  ],
+  "source_fingerprint": "76c9ee2209d5a5bf57fa0f6461e79733f8c41d25c48913d23d680b44123ec72c",
+  "runner": {
+    "provider": "github_actions",
+    "run_id": "49705321201",
+    "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+    "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+    "sandbox_disabled": false,
+    "authenticated": false
+  }
+}

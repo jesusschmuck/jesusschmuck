@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "0a5ca4bd509b4cb37d7081fb4afb1670e948dfeb",
+  "url": "https://www.jesusschmuck.com/thaddaeus-symbol-charm-schmuckstein-kreuz-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "7a86e90f568ada2608e3f148bf566d40f36d2f70518fcd8709ec5aeb036d614b",
+  "run_id": "49705321201",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797389690,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

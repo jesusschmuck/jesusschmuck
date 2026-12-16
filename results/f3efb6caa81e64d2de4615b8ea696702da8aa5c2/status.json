@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "f3efb6caa81e64d2de4615b8ea696702da8aa5c2",
+  "url": "https://www.jesusschmuck.com/thaddaeus-dreifarbiger-symbol-charm-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "5730307d869a912e135f48b534ce4a21952e38b539dd9dd4884ae400d2f31516",
+  "run_id": "49705321201",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797389690,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
