@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "a4a21e1efc266bfcc16b1e2dd5d00b141e84aecb",
+  "url": "https://www.jesusschmuck.com/produkt-schlagwort/templer-schmuck/",
+  "scenario": "initial",
+  "source_fingerprint": "eb1f5f4b12c61c7dce2db964483ed4b4964ecffbc449c05633035b7be85ba841",
+  "run_id": "50087932495",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797521198,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
