@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "393b5ce023e160943d369bfa7c51ad97de27217e",
+  "url": "https://www.jesusschmuck.com/eudora-templerkreuz-anhaenger-roter-ring/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "7a8625ff294a9932906b32baf98543df169800a2e4f51218e2d73b17c4a5feb2",
+  "run_id": "50013471524",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797497306,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

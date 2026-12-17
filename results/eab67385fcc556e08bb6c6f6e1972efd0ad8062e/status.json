@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "eab67385fcc556e08bb6c6f6e1972efd0ad8062e",
+  "url": "https://www.jesusschmuck.com/eudora-erzengel-michael-medaille-silberfarben/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "5730341a3f4d4fe0a02bef2668aed9e73f38d629ec167452ef2c89c72b0a9245",
+  "run_id": "50013471524",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797497306,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
