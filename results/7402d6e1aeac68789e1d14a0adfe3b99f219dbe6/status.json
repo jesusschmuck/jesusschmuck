@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "7402d6e1aeac68789e1d14a0adfe3b99f219dbe6",
+  "url": "https://www.jesusschmuck.com/villwice-benedikt-armband-haematit-kreuz/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "de60da0b6ef01f0079a91d04e4968df82375e481aada5655476d9c7538dd3cf5",
+  "run_id": "49959753222",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797474690,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

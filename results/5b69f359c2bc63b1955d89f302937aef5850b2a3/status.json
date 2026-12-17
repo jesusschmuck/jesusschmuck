@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "5b69f359c2bc63b1955d89f302937aef5850b2a3",
+  "url": "https://www.jesusschmuck.com/jytf-kreuzkette-bibelvers-edelstahl-60-cm/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "6e1075831a1e1d87798322ed7c2b5e78fa651c2e461810341fd9dac5a449fa3a",
+  "run_id": "49959753222",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797474690,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

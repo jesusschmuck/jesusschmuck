@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "f19685366194c77ff97a25928658660eb51dd803",
+  "url": "https://www.jesusschmuck.com/modian-bandring-hellblaue-zirkonia-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "cf5a4addcca9e6aedc547b4f1d07a3a8a9f17e3fc64359bfc106bf6855424757",
+  "run_id": "49959753222",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "c905f099bbb9bf356e11d85f4579d43a5b07b1b27602efae673a172e8578795e",
+  "attempts": 1,
+  "attempted_at": 1797474690,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
