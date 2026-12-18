@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "3a82661405c9e4645ab8bab9dda30e9c072a7104",
+  "url": "https://www.jesusschmuck.com/weihnachtsbotschaft-bedeutung/",
+  "scenario": "initial",
+  "source_fingerprint": "1fc6d0691815233f0c41fec6f65a0769d3d2788c29327e500635087b214d1776",
+  "run_id": "50410929036",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
+  "attempts": 1,
+  "attempted_at": 1797636789,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
