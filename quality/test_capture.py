@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Real sandboxed Chromium tests against an isolated anonymous local fixture."""
 import argparse, base64, hashlib, http.server, importlib.util, json, os, pathlib, shutil, tempfile, threading, urllib.parse
+from unittest import mock
 
 here=pathlib.Path(__file__).resolve().parent
 worker_path=here/'capture.py' if (here/'capture.py').exists() else here.parent/'worker/capture.py'
@@ -11,6 +12,32 @@ def ok(value,label):
     global checks
     checks+=1
     if not value: raise AssertionError(label)
+
+def test_browser_startup():
+    class Process:
+        def __init__(self, code=None): self.code=code
+        def poll(self): return self.code
+    with tempfile.TemporaryDirectory() as tmp:
+        portfile=pathlib.Path(tmp)/'DevToolsActivePort'
+        clock=[0.0]
+        def advance(seconds):
+            clock[0]+=seconds
+            if clock[0]>=20: portfile.write_text('9222\n')
+        with mock.patch.object(worker.time,'monotonic',side_effect=lambda:clock[0]), mock.patch.object(worker.time,'sleep',side_effect=advance):
+            ok(worker.wait_for_browser_port(Process(),portfile)==9222 and clock[0]>=20,'browser starting after old 12s limit is accepted')
+        portfile.write_text('')
+        with mock.patch.object(worker.time,'sleep',side_effect=lambda _:portfile.write_text('9333\n')):
+            ok(worker.wait_for_browser_port(Process(),portfile)==9333,'partially written port file is retried')
+        portfile.unlink()
+        clock[0]=0.0
+        with mock.patch.object(worker.time,'monotonic',side_effect=lambda:clock[0]), mock.patch.object(worker.time,'sleep',side_effect=lambda seconds:clock.__setitem__(0,clock[0]+seconds)):
+            try: worker.wait_for_browser_port(Process(),portfile,timeout=1)
+            except RuntimeError as exc: ok('timed out after 1s' in str(exc),'startup timeout is explicit and bounded')
+            else: raise AssertionError('stalled browser accepted')
+        portfile.write_text('9222\n')
+        try: worker.wait_for_browser_port(Process(7),portfile)
+        except RuntimeError as exc: ok('exit code 7' in str(exc),'exited browser rejected even with stale port file')
+        else: raise AssertionError('exited browser accepted')
 
 class Fixture(http.server.BaseHTTPRequestHandler):
     def log_message(self,*a): pass
@@ -37,6 +64,7 @@ fetch('https://outside.invalid/blocked').catch(()=>{});</script>'''
         global posts
         posts+=1;self.send_error(500)
 
+test_browser_startup()
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),Fixture)
 threading.Thread(target=server.serve_forever,daemon=True).start()
 origin=f'http://127.0.0.1:{server.server_port}/'
@@ -91,3 +119,4 @@ try:
     print(f'PASS {checks} sandboxed browser, lazy-image, broken-image, control, link, privacy and negative checks')
 finally:
     server.shutdown();server.server_close()
+

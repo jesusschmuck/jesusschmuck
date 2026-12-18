@@ -3,7 +3,7 @@
 import argparse, base64, hashlib, ipaddress, json, os, re, select, shutil, socket, struct
 import subprocess, tempfile, time, urllib.parse, urllib.request
 
-VERSION = "1.2.2"
+VERSION = "1.2.3"
 DENIED = ("wp-admin", "wp-login", "wp-json", "checkout", "warenkorb", "/cart", "/kasse", "my-account", "mein-konto", "order-pay", "order-received")
 
 def origin(url):
@@ -247,6 +247,24 @@ def bounded_screenshot(cdp,width,viewport_height,full_height,max_bytes=5*1024*10
         if height<=viewport_height:raise ValueError('Even one viewport exceeds transfer limit; no verified capture')
         height=max(viewport_height,int(height*.7));limited=True
 
+def wait_for_browser_port(process, portfile, timeout=45):
+    """Allow slow runner startup, including an incompletely written port file."""
+    end = time.monotonic() + timeout
+    while True:
+        code = process.poll()
+        if code is not None:
+            raise RuntimeError(f"Chromium exited during startup (exit code {code}); check browser and sandbox")
+        try:
+            with open(portfile) as f:
+                port = int(f.readline().strip())
+            if 1 <= port <= 65535:
+                return port
+        except (OSError, ValueError):
+            pass
+        if time.monotonic() >= end:
+            raise RuntimeError(f"Chromium startup timed out after {timeout}s; browser process is still running")
+        time.sleep(.1)
+
 def capture(args):
     validate_url(args.url, args.origin)
     os.makedirs(args.output, exist_ok=True)
@@ -260,13 +278,7 @@ def capture(args):
     process = subprocess.Popen(command, stdin=subprocess.DEVNULL, stdout=chrome_log, stderr=chrome_log)
     try:
         portfile = os.path.join(profile, "DevToolsActivePort")
-        end = time.monotonic()+12
-        while not os.path.exists(portfile):
-            if process.poll() is not None or time.monotonic() > end:
-                raise RuntimeError("Chromium unavailable; check installed browser and sandbox")
-            time.sleep(.1)
-        with open(portfile) as f:
-            port = int(f.readline().strip())
+        port = wait_for_browser_port(process, portfile)
         opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
         with opener.open(f"http://127.0.0.1:{port}/json/list", timeout=5) as response:
             tabs = json.load(response)
@@ -331,3 +343,4 @@ if __name__ == "__main__":
     if options.scenario not in ("initial", "variation_selection"):
         raise ValueError("Unknown scenario")
     capture(options)
+
