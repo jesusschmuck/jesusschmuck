@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "e6c03a531536a2e30166fbff7e3c369630862543",
+  "url": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "8679f5cc3c1cd52a68a4121d02de245bfd6c7a18f9516c497c52086a49a167ea",
+  "run_id": "50543515769",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
+  "attempts": 1,
+  "attempted_at": 1797716743,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

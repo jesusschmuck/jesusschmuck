@@ -1,0 +1,811 @@
+{
+  "worker_version": "1.2.3",
+  "job_id": "e6c03a531536a2e30166fbff7e3c369630862543",
+  "url": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/",
+  "scenario": "variation_selection",
+  "captures": [
+    {
+      "viewport": "mobile",
+      "width": 375,
+      "height": 10000,
+      "sha256": "41283998d2371023ee6d0eaffc29b565b609cb269f9e4d262bc6e863b69fd45d",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide swiper-slide-next"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          }
+        ],
+        "variation_selects": 2,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "MODIAN Marquise Moissanit-Ring 925 Silber · US 5–9 💎",
+        "final_url": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/?attribute_pa_ringgroesse=9&attribute_pa_edelsteinfarbe=0-50ct-x-1#variantenwahl",
+        "full_height": 14613,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/?attribute_pa_ringgroesse=5&attribute_pa_edelsteinfarbe=0-50ct-x-1#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "5",
+              "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "5",
+                "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+              },
+              "variation_id": 25292,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sc87093bc1fd443fab5859362c7f09ca9n.webp",
+              "stock_text": "8859 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/?attribute_pa_ringgroesse=6&attribute_pa_edelsteinfarbe=0-50ct-x-1#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "6",
+              "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "6",
+                "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+              },
+              "variation_id": 25293,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sc87093bc1fd443fab5859362c7f09ca9n.webp",
+              "stock_text": "8799 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/?attribute_pa_ringgroesse=7&attribute_pa_edelsteinfarbe=0-50ct-x-1#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "7",
+              "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "7",
+                "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+              },
+              "variation_id": 25294,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sc87093bc1fd443fab5859362c7f09ca9n.webp",
+              "stock_text": "8812 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/?attribute_pa_ringgroesse=8&attribute_pa_edelsteinfarbe=0-50ct-x-1#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "8",
+              "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "8",
+                "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+              },
+              "variation_id": 25295,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sc87093bc1fd443fab5859362c7f09ca9n.webp",
+              "stock_text": "8840 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/?attribute_pa_ringgroesse=9&attribute_pa_edelsteinfarbe=0-50ct-x-1#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "9",
+              "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "9",
+                "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+              },
+              "variation_id": 25296,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sc87093bc1fd443fab5859362c7f09ca9n.webp",
+              "stock_text": "8861 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 5,
+          "tested_links": 5,
+          "truncated": false,
+          "results": {
+            "pass": 5,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "pass"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 15,
+          "loaded": 15,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 0,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [],
+          "overall": "pass",
+          "scope_height": 10000
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "mobile.png"
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 8992,
+      "sha256": "251baaeeafa6847e2e144e83f7d0ced01741cbe7d761e3fdeefa301ac7f3c2e3",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          }
+        ],
+        "variation_selects": 2,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "MODIAN Marquise Moissanit-Ring 925 Silber · US 5–9 💎",
+        "final_url": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/?attribute_pa_ringgroesse=9&attribute_pa_edelsteinfarbe=0-50ct-x-1#variantenwahl",
+        "full_height": 8992,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/?attribute_pa_ringgroesse=5&attribute_pa_edelsteinfarbe=0-50ct-x-1#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "5",
+              "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "5",
+                "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+              },
+              "variation_id": 25292,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sc87093bc1fd443fab5859362c7f09ca9n.webp",
+              "stock_text": "8859 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/?attribute_pa_ringgroesse=6&attribute_pa_edelsteinfarbe=0-50ct-x-1#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "6",
+              "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "6",
+                "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+              },
+              "variation_id": 25293,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sc87093bc1fd443fab5859362c7f09ca9n.webp",
+              "stock_text": "8799 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/?attribute_pa_ringgroesse=7&attribute_pa_edelsteinfarbe=0-50ct-x-1#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "7",
+              "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "7",
+                "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+              },
+              "variation_id": 25294,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sc87093bc1fd443fab5859362c7f09ca9n.webp",
+              "stock_text": "8812 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/?attribute_pa_ringgroesse=8&attribute_pa_edelsteinfarbe=0-50ct-x-1#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "8",
+              "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "8",
+                "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+              },
+              "variation_id": 25295,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sc87093bc1fd443fab5859362c7f09ca9n.webp",
+              "stock_text": "8840 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-marquise-moissanit-ring-925-silber-msr0112/?attribute_pa_ringgroesse=9&attribute_pa_edelsteinfarbe=0-50ct-x-1#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "9",
+              "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "9",
+                "attribute_pa_edelsteinfarbe": "0-50ct-x-1"
+              },
+              "variation_id": 25296,
+              "price_text": "69,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sc87093bc1fd443fab5859362c7f09ca9n.webp",
+              "stock_text": "8861 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 5,
+          "tested_links": 5,
+          "truncated": false,
+          "results": {
+            "pass": 5,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "pass"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 31,
+          "loaded": 30,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 1,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [
+            {
+              "alt": "Erfahrungen & Bewertungen zu Jesusschmuck",
+              "complete": true,
+              "natural_width": 0
+            }
+          ],
+          "overall": "not_verified",
+          "scope_height": 8992
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 8992,
+        "truncated": false
+      },
+      "file": "desktop.png"
+    }
+  ],
+  "source_fingerprint": "8679f5cc3c1cd52a68a4121d02de245bfd6c7a18f9516c497c52086a49a167ea",
+  "runner": {
+    "provider": "github_actions",
+    "run_id": "50543515769",
+    "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+    "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
+    "sandbox_disabled": false,
+    "authenticated": false
+  }
+}
