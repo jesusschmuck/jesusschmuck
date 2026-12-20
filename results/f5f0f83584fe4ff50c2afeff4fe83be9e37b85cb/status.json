@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "f5f0f83584fe4ff50c2afeff4fe83be9e37b85cb",
+  "url": "https://www.jesusschmuck.com/modian-zirkonia-cocktailring-mintgruen-blau-925-silber/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "ed4aacfde8d774f709c3d394694f732ab7f4ab36a480a11efe3a0a95d176011f",
+  "run_id": "50691187651",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
+  "attempts": 1,
+  "attempted_at": 1797807286,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
