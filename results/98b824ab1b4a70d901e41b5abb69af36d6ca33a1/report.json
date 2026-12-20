@@ -1,0 +1,1145 @@
+{
+  "worker_version": "1.2.3",
+  "job_id": "98b824ab1b4a70d901e41b5abb69af36d6ca33a1",
+  "url": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/",
+  "scenario": "variation_selection",
+  "captures": [
+    {
+      "viewport": "mobile",
+      "width": 375,
+      "height": 10000,
+      "sha256": "9780f5944dce867c46a402eccfe4ff10ababe5b2014fbad744fd5bcf323cdd8b",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": "breadcrumb-separator"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": "breadcrumb-separator"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide swiper-slide-next"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          }
+        ],
+        "variation_selects": 2,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "MODIAN Zirkoniaring 925 Silber · Rosa oder Gelb 💍",
+        "final_url": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=9&attribute_pa_edelsteinfarbe=pink-color#variantenwahl",
+        "full_height": 13668,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=7&attribute_pa_edelsteinfarbe=pink-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "7",
+              "attribute_pa_edelsteinfarbe": "pink-color"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "7",
+                "attribute_pa_edelsteinfarbe": "pink-color"
+              },
+              "variation_id": 25310,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S988b40ac0b274360aa1fc824a922bc29l.webp",
+              "stock_text": "2771 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=7&attribute_pa_edelsteinfarbe=yellow-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "7",
+              "attribute_pa_edelsteinfarbe": "yellow-color"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "7",
+                "attribute_pa_edelsteinfarbe": "yellow-color"
+              },
+              "variation_id": 25311,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S40bec03606fd4b8d8a5b09ea93779305q.webp",
+              "stock_text": "2878 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=5&attribute_pa_edelsteinfarbe=pink-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "5",
+              "attribute_pa_edelsteinfarbe": "pink-color"
+            },
+            "observed": {
+              "form": false
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=5&attribute_pa_edelsteinfarbe=yellow-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": false,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "5",
+              "attribute_pa_edelsteinfarbe": "yellow-color"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "5",
+                "attribute_pa_edelsteinfarbe": "pink-color"
+              },
+              "variation_id": 0,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S6ad81d7d64a044bd878cc6d1a8c19e20G-441x441.webp",
+              "stock_text": "",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=6&attribute_pa_edelsteinfarbe=pink-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "6",
+              "attribute_pa_edelsteinfarbe": "pink-color"
+            },
+            "observed": {
+              "form": false
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=6&attribute_pa_edelsteinfarbe=yellow-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": false,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "6",
+              "attribute_pa_edelsteinfarbe": "yellow-color"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "6",
+                "attribute_pa_edelsteinfarbe": "pink-color"
+              },
+              "variation_id": 0,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S6ad81d7d64a044bd878cc6d1a8c19e20G-441x441.webp",
+              "stock_text": "",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=8&attribute_pa_edelsteinfarbe=pink-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "8",
+              "attribute_pa_edelsteinfarbe": "pink-color"
+            },
+            "observed": {
+              "form": false
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=8&attribute_pa_edelsteinfarbe=yellow-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": false,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "8",
+              "attribute_pa_edelsteinfarbe": "yellow-color"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "8",
+                "attribute_pa_edelsteinfarbe": "pink-color"
+              },
+              "variation_id": 0,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S6ad81d7d64a044bd878cc6d1a8c19e20G-441x441.webp",
+              "stock_text": "",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=9&attribute_pa_edelsteinfarbe=pink-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "9",
+              "attribute_pa_edelsteinfarbe": "pink-color"
+            },
+            "observed": {
+              "form": false
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=9&attribute_pa_edelsteinfarbe=yellow-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": false,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "9",
+              "attribute_pa_edelsteinfarbe": "yellow-color"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "9",
+                "attribute_pa_edelsteinfarbe": "pink-color"
+              },
+              "variation_id": 0,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S6ad81d7d64a044bd878cc6d1a8c19e20G-441x441.webp",
+              "stock_text": "",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 10,
+          "tested_links": 10,
+          "truncated": false,
+          "results": {
+            "pass": 2,
+            "fail": 0,
+            "not_verified": 8
+          },
+          "overall": "not_verified"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 13,
+          "loaded": 13,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 0,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [],
+          "overall": "pass",
+          "scope_height": 10000
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "mobile.png"
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 8568,
+      "sha256": "05b65f1ddb03f802b9a234ef90f2c539060b7593297aa5f49e775fade7802a9a",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          }
+        ],
+        "variation_selects": 2,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "MODIAN Zirkoniaring 925 Silber · Rosa oder Gelb 💍",
+        "final_url": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=9&attribute_pa_edelsteinfarbe=pink-color#variantenwahl",
+        "full_height": 8568,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=7&attribute_pa_edelsteinfarbe=pink-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "7",
+              "attribute_pa_edelsteinfarbe": "pink-color"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "7",
+                "attribute_pa_edelsteinfarbe": "pink-color"
+              },
+              "variation_id": 25310,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S988b40ac0b274360aa1fc824a922bc29l.webp",
+              "stock_text": "2771 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=7&attribute_pa_edelsteinfarbe=yellow-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "7",
+              "attribute_pa_edelsteinfarbe": "yellow-color"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "7",
+                "attribute_pa_edelsteinfarbe": "yellow-color"
+              },
+              "variation_id": 25311,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S40bec03606fd4b8d8a5b09ea93779305q.webp",
+              "stock_text": "2878 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=5&attribute_pa_edelsteinfarbe=pink-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "5",
+              "attribute_pa_edelsteinfarbe": "pink-color"
+            },
+            "observed": {
+              "form": false
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=5&attribute_pa_edelsteinfarbe=yellow-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": false,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "5",
+              "attribute_pa_edelsteinfarbe": "yellow-color"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "5",
+                "attribute_pa_edelsteinfarbe": "pink-color"
+              },
+              "variation_id": 0,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S6ad81d7d64a044bd878cc6d1a8c19e20G-800x800.webp",
+              "stock_text": "",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=6&attribute_pa_edelsteinfarbe=pink-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "6",
+              "attribute_pa_edelsteinfarbe": "pink-color"
+            },
+            "observed": {
+              "form": false
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=6&attribute_pa_edelsteinfarbe=yellow-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": false,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "6",
+              "attribute_pa_edelsteinfarbe": "yellow-color"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "6",
+                "attribute_pa_edelsteinfarbe": "pink-color"
+              },
+              "variation_id": 0,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S6ad81d7d64a044bd878cc6d1a8c19e20G-800x800.webp",
+              "stock_text": "",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=8&attribute_pa_edelsteinfarbe=pink-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "8",
+              "attribute_pa_edelsteinfarbe": "pink-color"
+            },
+            "observed": {
+              "form": false
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=8&attribute_pa_edelsteinfarbe=yellow-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": false,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "8",
+              "attribute_pa_edelsteinfarbe": "yellow-color"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "8",
+                "attribute_pa_edelsteinfarbe": "pink-color"
+              },
+              "variation_id": 0,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S6ad81d7d64a044bd878cc6d1a8c19e20G-800x800.webp",
+              "stock_text": "",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=9&attribute_pa_edelsteinfarbe=pink-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "9",
+              "attribute_pa_edelsteinfarbe": "pink-color"
+            },
+            "observed": {
+              "form": false
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/?attribute_pa_ringgroesse=9&attribute_pa_edelsteinfarbe=yellow-color#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": false,
+            "expected_attributes": {
+              "attribute_pa_ringgroesse": "9",
+              "attribute_pa_edelsteinfarbe": "yellow-color"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_ringgroesse": "9",
+                "attribute_pa_edelsteinfarbe": "pink-color"
+              },
+              "variation_id": 0,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S6ad81d7d64a044bd878cc6d1a8c19e20G-800x800.webp",
+              "stock_text": "",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "not_verified",
+              "variation_id": "not_verified",
+              "price": "not_verified",
+              "image": "not_verified",
+              "stock": "not_verified",
+              "overall": "not_verified"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 10,
+          "tested_links": 10,
+          "truncated": false,
+          "results": {
+            "pass": 2,
+            "fail": 0,
+            "not_verified": 8
+          },
+          "overall": "not_verified"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 29,
+          "loaded": 28,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 1,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [
+            {
+              "alt": "Erfahrungen & Bewertungen zu Jesusschmuck",
+              "complete": true,
+              "natural_width": 0
+            }
+          ],
+          "overall": "not_verified",
+          "scope_height": 8568
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 8568,
+        "truncated": false
+      },
+      "file": "desktop.png"
+    }
+  ],
+  "source_fingerprint": "2f738a12d80e173944b40d03738c7e869b3f47e4d0b19968e7f118b3ec8f4fdc",
+  "runner": {
+    "provider": "github_actions",
+    "run_id": "50557386171",
+    "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+    "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
+    "sandbox_disabled": false,
+    "authenticated": false
+  }
+}

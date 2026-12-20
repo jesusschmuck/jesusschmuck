@@ -4,12 +4,12 @@
   "url": "https://www.jesusschmuck.com/modian-zirkoniaring-smaragdschliff-rosa-gelb-925-silber/",
   "scenario": "variation_selection",
   "source_fingerprint": "2f738a12d80e173944b40d03738c7e869b3f47e4d0b19968e7f118b3ec8f4fdc",
-  "run_id": "50543515769",
+  "run_id": "50557386171",
   "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
   "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
-  "attempts": 1,
-  "attempted_at": 1797716743,
-  "state": "retry_wait",
-  "next_retry_at": 1797717643,
-  "error_code": "browser_failed"
+  "attempts": 2,
+  "attempted_at": 1797725269,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
 }
