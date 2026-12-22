@@ -1,15 +1,16 @@
 {
   "schema_version": 1,
-  "at": 1797923248,
-  "run_id": "50996642459",
+  "at": 1797951420,
+  "run_id": "51088407447",
   "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
   "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
-  "queue_verified": true,
+  "queue_verified": false,
+  "error_code": "connection_failed",
   "counts": {
     "complete": 0,
     "failed": 0,
     "deferred": 0,
     "invalid": 0
   },
-  "state": "ok"
+  "state": "queue_unavailable"
 }
