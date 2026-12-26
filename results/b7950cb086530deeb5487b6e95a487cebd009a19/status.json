@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "b7950cb086530deeb5487b6e95a487cebd009a19",
+  "url": "https://www.jesusschmuck.com/wostu-weihnachtscharms-925-silber-6-motive/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "0e3435b82a7bcabf07a4645b765ddcae87ad106900deb08c2bf7e669fda1edde",
+  "run_id": "51890238739",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
+  "attempts": 1,
+  "attempted_at": 1798255675,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
