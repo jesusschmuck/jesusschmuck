@@ -1,0 +1,1231 @@
+{
+  "worker_version": "1.2.3",
+  "job_id": "a266b2385989e965f4922c7464580ff1f7ac9527",
+  "url": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/",
+  "scenario": "variation_selection",
+  "captures": [
+    {
+      "viewport": "mobile",
+      "width": 375,
+      "height": 10000,
+      "sha256": "5a351728641eaaf33199dcf1ae56a81f2aa7e6f90f09a9f52673862543250a19",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": "breadcrumb-separator"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide swiper-slide-next"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "WOSTU Ear Cuffs · 925 Silber & 16 Designs ✨",
+        "final_url": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce1135#variantenwahl",
+        "full_height": 20354,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=cqe1022#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "cqe1022"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "cqe1022"
+              },
+              "variation_id": 25530,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-H8c6449d731d94cbda438a57f4554a859S.webp",
+              "stock_text": "1987 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=cqe1025#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "cqe1025"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "cqe1025"
+              },
+              "variation_id": 25529,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Hda8cca6674874ad2831c9c3027e35de3k.webp",
+              "stock_text": "1995 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce998-a#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce998-a"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce998-a"
+              },
+              "variation_id": 25531,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S48b468a64f4f47179328a79f41f7ecf5b.webp",
+              "stock_text": "1963 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce994-a#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce994-a"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce994-a"
+              },
+              "variation_id": 25538,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sd1462f343ddc4cce8a9284768dd597cew.webp",
+              "stock_text": "1991 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce995-a#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce995-a"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce995-a"
+              },
+              "variation_id": 25534,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Scf6efc2cb51944b08886fe41313c2be7h.webp",
+              "stock_text": "1996 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce904#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce904"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce904"
+              },
+              "variation_id": 25535,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sb4faf97d18e840ec823e418eb3da13b1Z.webp",
+              "stock_text": "1993 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce996-a#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce996-a"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce996-a"
+              },
+              "variation_id": 25536,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sc63535e6252844c7a3ea661638c8f9acT.webp",
+              "stock_text": "1992 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce997-a#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce997-a"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce997-a"
+              },
+              "variation_id": 25537,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S9faef23e6b15452893adeadb2bd2b5cee.webp",
+              "stock_text": "1990 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=cqe1023#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "cqe1023"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "cqe1023"
+              },
+              "variation_id": 25527,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-H086c316ac0ba457dbd931849dbb0ccbbj.webp",
+              "stock_text": "1998 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce999-a#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce999-a"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce999-a"
+              },
+              "variation_id": 25528,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S537a21402bf043c797fd6a7f7dcd4793W.webp",
+              "stock_text": "11 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce1295#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce1295"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce1295"
+              },
+              "variation_id": 25532,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S9ce2318e38894146a0d10cbe145af102o.webp",
+              "stock_text": "1997 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce1135#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce1135"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce1135"
+              },
+              "variation_id": 25539,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sb1cb05324b9e4c0a8334d2fd110c80afB.webp",
+              "stock_text": "1995 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 16,
+          "tested_links": 12,
+          "truncated": true,
+          "results": {
+            "pass": 12,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "not_verified"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 22,
+          "loaded": 22,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 0,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [],
+          "overall": "pass",
+          "scope_height": 10000
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "mobile.png"
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 10000,
+      "sha256": "77ac8511ba18bc13a216e5625883ccb0feafda38cedc1304af41d5f089111ad2",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "WOSTU Ear Cuffs · 925 Silber & 16 Designs ✨",
+        "final_url": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce1135#variantenwahl",
+        "full_height": 10978,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=cqe1022#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "cqe1022"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "cqe1022"
+              },
+              "variation_id": 25530,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-H8c6449d731d94cbda438a57f4554a859S.webp",
+              "stock_text": "1987 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=cqe1025#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "cqe1025"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "cqe1025"
+              },
+              "variation_id": 25529,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Hda8cca6674874ad2831c9c3027e35de3k.webp",
+              "stock_text": "1995 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce998-a#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce998-a"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce998-a"
+              },
+              "variation_id": 25531,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S48b468a64f4f47179328a79f41f7ecf5b.webp",
+              "stock_text": "1963 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce994-a#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce994-a"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce994-a"
+              },
+              "variation_id": 25538,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sd1462f343ddc4cce8a9284768dd597cew.webp",
+              "stock_text": "1991 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce995-a#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce995-a"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce995-a"
+              },
+              "variation_id": 25534,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Scf6efc2cb51944b08886fe41313c2be7h.webp",
+              "stock_text": "1996 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce904#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce904"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce904"
+              },
+              "variation_id": 25535,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sb4faf97d18e840ec823e418eb3da13b1Z.webp",
+              "stock_text": "1993 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce996-a#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce996-a"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce996-a"
+              },
+              "variation_id": 25536,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sc63535e6252844c7a3ea661638c8f9acT.webp",
+              "stock_text": "1992 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce997-a#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce997-a"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce997-a"
+              },
+              "variation_id": 25537,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S9faef23e6b15452893adeadb2bd2b5cee.webp",
+              "stock_text": "1990 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=cqe1023#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "cqe1023"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "cqe1023"
+              },
+              "variation_id": 25527,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-H086c316ac0ba457dbd931849dbb0ccbbj.webp",
+              "stock_text": "1998 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce999-a#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce999-a"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce999-a"
+              },
+              "variation_id": 25528,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S537a21402bf043c797fd6a7f7dcd4793W.webp",
+              "stock_text": "11 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce1295#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce1295"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce1295"
+              },
+              "variation_id": 25532,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S9ce2318e38894146a0d10cbe145af102o.webp",
+              "stock_text": "1997 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/wostu-ear-cuffs-925-silber-16-designs/?attribute_pa_edelsteinfarbe=sce1135#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_edelsteinfarbe": "sce1135"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_edelsteinfarbe": "sce1135"
+              },
+              "variation_id": 25539,
+              "price_text": "29,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sb1cb05324b9e4c0a8334d2fd110c80afB.webp",
+              "stock_text": "1995 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 16,
+          "tested_links": 12,
+          "truncated": true,
+          "results": {
+            "pass": 12,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "not_verified"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 49,
+          "loaded": 49,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 0,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [],
+          "overall": "pass",
+          "scope_height": 10000
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "images.provenexpert.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "desktop.png"
+    }
+  ],
+  "source_fingerprint": "416abed15fd01a0534f776198eff6a229cb41d7831c3f456037b9a0b5d7c07be",
+  "runner": {
+    "provider": "github_actions",
+    "run_id": "52062815712",
+    "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+    "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
+    "sandbox_disabled": false,
+    "authenticated": false
+  }
+}
