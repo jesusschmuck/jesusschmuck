@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "9d53d2ef9e75a74b3cc0cf3c3e2d3defb45a70e8",
+  "url": "https://www.jesusschmuck.com/wostu-weihnachtsringe-925-silber-11-designs/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "14bb237f98fe1184ebe2b3e5fd9240300999aa90209762ac5f1378b1b3064aa3",
+  "run_id": "52880927329",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
+  "attempts": 1,
+  "attempted_at": 1798681565,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
