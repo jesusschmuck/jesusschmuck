@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "06ab08c4c53b7f1d2c1f65faf039ae91b5b12fcf",
+  "url": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "acb2d0464b81f47d42679fd05dd550f3407ab51320d3b1c3a792944be1e76564",
+  "run_id": "53287336261",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
+  "attempts": 1,
+  "attempted_at": 1798887328,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

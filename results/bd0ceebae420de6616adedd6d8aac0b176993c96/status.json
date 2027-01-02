@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "bd0ceebae420de6616adedd6d8aac0b176993c96",
+  "url": "https://www.jesusschmuck.com/urnenkette-engelsfluegel-kreuz-zylinder/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "b21d5000d2de50fd369bed82db025aef3ab92e943ef7140f50ef83c63756df74",
+  "run_id": "53287336261",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
+  "attempts": 1,
+  "attempted_at": 1798887328,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}

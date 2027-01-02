@@ -1,0 +1,1219 @@
+{
+  "worker_version": "1.2.3",
+  "job_id": "06ab08c4c53b7f1d2c1f65faf039ae91b5b12fcf",
+  "url": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/",
+  "scenario": "variation_selection",
+  "captures": [
+    {
+      "viewport": "mobile",
+      "width": 375,
+      "height": 10000,
+      "sha256": "38a6aeeb90bb7cb28cd063d6c079425ddc60ef94f436221a7a95dd0949081343",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": "breadcrumb-separator"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": "breadcrumb-separator"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide swiper-slide-next"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "Schmucktablett-Set | 8 oder 10 Teile, elf Farben 💎",
+        "final_url": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-gray-a10#variantenwahl",
+        "full_height": 22938,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-gray-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-gray-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-gray-a8"
+              },
+              "variation_id": 25759,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sefd89818d6324f38a7d19dfcde3057cck.webp",
+              "stock_text": "15 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-beige-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-beige-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-beige-a8"
+              },
+              "variation_id": 25762,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S902f3ccbf9844bc6af9e1fb78d77ec9e0.webp",
+              "stock_text": "7 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-black-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-black-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-black-a8"
+              },
+              "variation_id": 25772,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S42ad622e9cf54860862adf0f1ce59107q.webp",
+              "stock_text": "5 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-blue-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-blue-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-blue-a8"
+              },
+              "variation_id": 25776,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S9dea1c5d57cd4f3fbfeb723a76b2cf1f3.webp",
+              "stock_text": "6 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-green-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-green-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-green-a8"
+              },
+              "variation_id": 25774,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S5646041bb6b84c6396399b077953b78dZ.webp",
+              "stock_text": "3 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-red-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-red-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-red-a8"
+              },
+              "variation_id": 25773,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sbbc8ce3a0f234563bf90cca92f6980d6O.webp",
+              "stock_text": "3 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-pink-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-pink-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-pink-a8"
+              },
+              "variation_id": 25767,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S8a6178d47912455e816e80435a4ddef8l.webp",
+              "stock_text": "1 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-vitoe-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-vitoe-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-vitoe-a8"
+              },
+              "variation_id": 25775,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sa99b690cd4524bd5a5107eec56e866c4A.webp",
+              "stock_text": "8 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-yellow-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-yellow-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-yellow-a8"
+              },
+              "variation_id": 25764,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S52af3604f6024783bfbabb532d9e593bJ.webp",
+              "stock_text": "8 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-orange-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-orange-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-orange-a8"
+              },
+              "variation_id": 25768,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sb3563db5e7ab46caaffd258d0fdb1921b.webp",
+              "stock_text": "4 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-brown-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-brown-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-brown-a8"
+              },
+              "variation_id": 25770,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S4dfb436107e7456abf3911eb7bcae901U.webp",
+              "stock_text": "3 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-gray-a10#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-gray-a10"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-gray-a10"
+              },
+              "variation_id": 25756,
+              "price_text": "59,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sa6d3043caa634f8f9a4715e88c270801N.webp",
+              "stock_text": "11 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 22,
+          "tested_links": 12,
+          "truncated": true,
+          "results": {
+            "pass": 12,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "not_verified"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 21,
+          "loaded": 21,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 0,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [],
+          "overall": "pass",
+          "scope_height": 10000
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "mobile.png"
+    },
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 10000,
+      "sha256": "1452d1c6e5f83afc34ac9adf6d5e68859c28ebe7756a1358bc4dbecabf4701a3",
+      "checks": {
+        "horizontal_overflow": false,
+        "overflow_elements": [
+          {
+            "tag": "DIV",
+            "id": "shoptimizerCartDrawer",
+            "class": "shoptimizer-mini-cart-wrap"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "cart-drawer-heading"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "class": "close-drawer"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "class": ""
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "class": "[object SVGAnimatedString]"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget woocommerce widget_shopping_cart"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "widget_shopping_cart_content"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          },
+          {
+            "tag": "IMG",
+            "id": "",
+            "class": "pdp-img wp-post-image"
+          },
+          {
+            "tag": "LI",
+            "id": "",
+            "class": "woocommerce-product-gallery__image swiper-slide"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "class": "swiper-slide-imglink"
+          }
+        ],
+        "variation_selects": 1,
+        "variation_selected": true,
+        "button_states": [
+          {
+            "text": "In den Warenkorb",
+            "disabled": false,
+            "visible": true
+          }
+        ],
+        "document_title": "Schmucktablett-Set | 8 oder 10 Teile, elf Farben 💎",
+        "final_url": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-gray-a10#variantenwahl",
+        "full_height": 12170,
+        "variation_checks": [
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-gray-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-gray-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-gray-a8"
+              },
+              "variation_id": 25759,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sefd89818d6324f38a7d19dfcde3057cck.webp",
+              "stock_text": "15 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-beige-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-beige-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-beige-a8"
+              },
+              "variation_id": 25762,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S902f3ccbf9844bc6af9e1fb78d77ec9e0.webp",
+              "stock_text": "7 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-black-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-black-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-black-a8"
+              },
+              "variation_id": 25772,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S42ad622e9cf54860862adf0f1ce59107q.webp",
+              "stock_text": "5 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-blue-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-blue-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-blue-a8"
+              },
+              "variation_id": 25776,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S9dea1c5d57cd4f3fbfeb723a76b2cf1f3.webp",
+              "stock_text": "6 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-green-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-green-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-green-a8"
+              },
+              "variation_id": 25774,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S5646041bb6b84c6396399b077953b78dZ.webp",
+              "stock_text": "3 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-red-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-red-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-red-a8"
+              },
+              "variation_id": 25773,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sbbc8ce3a0f234563bf90cca92f6980d6O.webp",
+              "stock_text": "3 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-pink-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-pink-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-pink-a8"
+              },
+              "variation_id": 25767,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S8a6178d47912455e816e80435a4ddef8l.webp",
+              "stock_text": "1 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-vitoe-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-vitoe-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-vitoe-a8"
+              },
+              "variation_id": 25775,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sa99b690cd4524bd5a5107eec56e866c4A.webp",
+              "stock_text": "8 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-yellow-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-yellow-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-yellow-a8"
+              },
+              "variation_id": 25764,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S52af3604f6024783bfbabb532d9e593bJ.webp",
+              "stock_text": "8 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-orange-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-orange-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-orange-a8"
+              },
+              "variation_id": 25768,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sb3563db5e7ab46caaffd258d0fdb1921b.webp",
+              "stock_text": "4 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-brown-a8#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-brown-a8"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-brown-a8"
+              },
+              "variation_id": 25770,
+              "price_text": "49,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-S4dfb436107e7456abf3911eb7bcae901U.webp",
+              "stock_text": "3 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          },
+          {
+            "href": "https://www.jesusschmuck.com/schmucktablett-set-8-10-teile/?attribute_pa_farbe=6009-gray-a10#variantenwahl",
+            "method": "selection_help_link",
+            "interaction_verified": true,
+            "expected_attributes": {
+              "attribute_pa_farbe": "6009-gray-a10"
+            },
+            "observed": {
+              "form": true,
+              "attributes": {
+                "attribute_pa_farbe": "6009-gray-a10"
+              },
+              "variation_id": 25756,
+              "price_text": "59,99 €",
+              "image_url": "https://www.jesusschmuck.com/wp-content/uploads/2026/12/kf-Sa6d3043caa634f8f9a4715e88c270801N.webp",
+              "stock_text": "11 vorrätig",
+              "button_disabled": false,
+              "button_present": true
+            },
+            "checks": {
+              "attributes": "pass",
+              "variation_id": "pass",
+              "price": "pass",
+              "image": "pass",
+              "stock": "pass",
+              "overall": "pass"
+            }
+          }
+        ],
+        "variation_check_summary": {
+          "method": "selection_help_links",
+          "total_links": 22,
+          "tested_links": 12,
+          "truncated": true,
+          "results": {
+            "pass": 12,
+            "fail": 0,
+            "not_verified": 0
+          },
+          "overall": "not_verified"
+        },
+        "image_checks": {
+          "scope": "captured_area",
+          "total": 57,
+          "loaded": 57,
+          "broken": 0,
+          "pending": 0,
+          "blocked_by_policy": 0,
+          "broken_images": [],
+          "pending_images": [],
+          "policy_blocked_images": [],
+          "overall": "pass",
+          "scope_height": 10000
+        },
+        "capture_size_limited": false,
+        "blocked_requests": [
+          {
+            "host": "cdn.jsdelivr.net",
+            "method": "GET"
+          },
+          {
+            "host": "www.google.com",
+            "method": "GET"
+          },
+          {
+            "host": "unpkg.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "www.jesusschmuck.com",
+            "method": "POST"
+          },
+          {
+            "host": "c.paypal.com",
+            "method": "GET"
+          },
+          {
+            "host": "www.googletagmanager.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          },
+          {
+            "host": "js.stripe.com",
+            "method": "GET"
+          }
+        ],
+        "capture_height": 10000,
+        "truncated": true
+      },
+      "file": "desktop.png"
+    }
+  ],
+  "source_fingerprint": "acb2d0464b81f47d42679fd05dd550f3407ab51320d3b1c3a792944be1e76564",
+  "runner": {
+    "provider": "github_actions",
+    "run_id": "53287336261",
+    "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+    "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
+    "sandbox_disabled": false,
+    "authenticated": false
+  }
+}

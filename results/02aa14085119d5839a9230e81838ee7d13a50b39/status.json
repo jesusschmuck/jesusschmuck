@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "job_id": "02aa14085119d5839a9230e81838ee7d13a50b39",
+  "url": "https://www.jesusschmuck.com/erzengel-michael-ring-halo-us-6-10/",
+  "scenario": "variation_selection",
+  "source_fingerprint": "fd4086c797b8b6479fb7a358645ffd6792fe0354a666fc14435e1a71136f5340",
+  "run_id": "53287336261",
+  "source_commit": "0e7df2f5199ea4cf3f2fd514c9a20e3a36c379dc",
+  "worker_sha256": "7d0b860543f60096b8cfc89f7473d04bc3c9613911ba0822dc1f8f52e05aeb64",
+  "attempts": 1,
+  "attempted_at": 1798887328,
+  "state": "complete",
+  "next_retry_at": 0,
+  "error_code": "none"
+}
